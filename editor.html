@@ -67,7 +67,7 @@ footer a{color:#f3d98b}
 <body>
 <header>
   <h1>💌 ဖိတ်စာ ပြင်ဆင်ရန် Editor</h1>
-  <p>Template နှင့် Design (တစ်မျိုးကို ၂၅ မျိုး၊ စုစုပေါင်း ၁၀၀) ရွေးပါ၊ စာသားဖြည့်ပါ၊ ကိုယ့်ဓာတ်ပုံ ထည့်ပါ — ပြီးရင် အဆင်သင့် ဖိတ်စာ HTML ဖိုင်ကို ဒေါင်းလုဒ် ဆွဲယူပါ။ Code ပြင်ရန် မလိုပါ။</p>
+  <p>Template နှင့် Design (စုစုပေါင်း ၁၃၃ မျိုး — မင်္ဂလာ ၂၈ မျိုး၊ မွေးနေ့/ပါတီ/ဘွဲ့ရပွဲ ၂၅ မျိုးစီ၊ အလှူ/အိမ်သစ်/ဆိုင်သစ် ၁၀ မျိုးစီ) ရွေးပါ၊ စာသားဖြည့်ပါ၊ ကိုယ့်ဓာတ်ပုံ ထည့်ပါ — ပြီးရင် အဆင်သင့် ဖိတ်စာ HTML ဖိုင်ကို ဒေါင်းလုဒ် ဆွဲယူပါ။ Code ပြင်ရန် မလိုပါ။</p>
 </header>
 
 <div class="layout">
@@ -78,23 +78,26 @@ footer a{color:#f3d98b}
       <button type="button" data-template="birthday"><span class="ico">🎂</span>မွေးနေ့ဖိတ်စာ</button>
       <button type="button" data-template="party"><span class="ico">✨</span>ပါတီဖိတ်စာ</button>
       <button type="button" data-template="graduation"><span class="ico">🎓</span>ဘွဲ့ရပွဲဖိတ်စာ</button>
+      <button type="button" data-template="donation"><span class="ico">🙏</span>အလှူဖိတ်စာ</button>
+      <button type="button" data-template="housewarming"><span class="ico">🏠</span>အိမ်သစ်ဖိတ်စာ</button>
+      <button type="button" data-template="shop"><span class="ico">🏪</span>ဆိုင်သစ်ဖိတ်စာ</button>
     </div>
 
-    <h2>Design ရွေးပါ <span style="font-size:.9rem;color:#a7b4cc">(တစ်မျိုးကို ၂၅ မျိုး)</span></h2>
+    <h2>Design ရွေးပါ <span style="font-size:.9rem;color:#a7b4cc">(မင်္ဂလာ ၂၈ · မွေးနေ့/ပါတီ/ဘွဲ့ရ ၂၅ စီ · အလှူ/အိမ်သစ်/ဆိုင်သစ် ၁၀ စီ)</span></h2>
     <div class="designs" id="designPicker"></div>
 
     <h2>၂။ အချက်အလက် ဖြည့်ပါ</h2>
-    <label for="f-title">ပွဲခေါင်းစဉ်</label>
+    <label for="f-title" id="l-title">ပွဲခေါင်းစဉ်</label>
     <input type="text" id="f-title">
-    <label for="f-names">အမည် / ဖိတ်ကြားသူ <span class="hint">(ဥပမာ — မောင်အောင်အောင် နှင့် မလှလှ)</span></label>
+    <label for="f-names" id="l-names">အမည် / ဖိတ်ကြားသူ <span class="hint">(ဥပမာ — မောင်အောင်အောင် နှင့် မလှလှ)</span></label>
     <input type="text" id="f-names">
     <div class="row">
       <div>
-        <label for="f-date">ပွဲနေ့ရက်</label>
+        <label for="f-date" id="l-date">ပွဲနေ့ရက်</label>
         <input type="date" id="f-date">
       </div>
       <div>
-        <label for="f-time">စတင်ချိန်</label>
+        <label for="f-time" id="l-time">စတင်ချိန်</label>
         <input type="time" id="f-time">
       </div>
     </div>
@@ -107,9 +110,9 @@ footer a{color:#f3d98b}
       <option value="5">၅ နာရီ</option>
       <option value="6">၆ နာရီ</option>
     </select>
-    <label for="f-venue">ပွဲနေရာ အမည်</label>
+    <label for="f-venue" id="l-venue">ပွဲနေရာ အမည်</label>
     <input type="text" id="f-venue">
-    <label for="f-address">လိပ်စာ</label>
+    <label for="f-address" id="l-address">လိပ်စာ</label>
     <input type="text" id="f-address">
     <label for="f-maps">Google Maps link <span class="hint">(Maps မှာ နေရာရှာပြီး Share link ကူးထည့်ပါ)</span></label>
     <input type="url" id="f-maps" placeholder="https://maps.app.goo.gl/...">
@@ -125,14 +128,61 @@ footer a{color:#f3d98b}
     </div>
     <label for="f-messenger">Messenger အမည် / link <span class="hint">(ဥပမာ — your.page.name)</span></label>
     <input type="text" id="f-messenger">
-    <label for="f-note">ထပ်ဆောင်း မှတ်ချက် / ဖိတ်ကြားစာ</label>
+    <label for="f-note" id="l-note">ထပ်ဆောင်း မှတ်ချက် / ဖိတ်ကြားစာ</label>
     <textarea id="f-note"></textarea>
+
+    <h2 style="margin-top:1.3rem">✨ အပို အချက်များ <span style="font-size:.9rem;color:#a7b4cc">(မဖြည့်ရင် ဖိတ်စာမှာ မပေါ်ပါ)</span></h2>
+    <div class="row">
+      <div>
+        <label for="f-parents1" id="l-parents1">မိဘအမည် — သတို့သားဘက် <span class="hint">(မင်္ဂလာမဟုတ်ရင် မိဘ/အုပ်ထိန်းသူ)</span></label>
+        <input type="text" id="f-parents1" placeholder="ဥပမာ — ဦးဘမောင် နှင့် ဒေါ်ခင်စိန်">
+      </div>
+      <div>
+        <label for="f-parents2" id="l-parents2">မိဘအမည် — သတို့သမီးဘက်</label>
+        <input type="text" id="f-parents2" placeholder="ဥပမာ — ဦးထွန်းရွှေ နှင့် ဒေါ်မယ်တင်">
+      </div>
+    </div>
+    <label for="f-livestream">Live stream link <span class="hint">(မလာနိုင်သူတွေ အွန်လိုင်းက ကြည့်ဖို့ — Facebook/YouTube Live link)</span></label>
+    <input type="url" id="f-livestream" placeholder="https://www.facebook.com/.../videos/...">
+    <label for="f-hashtag">Hashtag <span class="hint">(ပွဲဓာတ်ပုံတွေ စုဖို့ — ဥပမာ #AungAungHlaHla2027)</span></label>
+    <input type="text" id="f-hashtag" placeholder="#OurSpecialDay2027">
+    <label for="f-promo" id="l-promo">🎉 အထူး အစီအစဉ် <span class="hint">(ဆိုင်ဖွင့်ပွဲ လျှော့ဈေး စသည် — မဖြည့်ရင် မပေါ်ပါ)</span></label>
+    <input type="text" id="f-promo" placeholder="ဥပမာ — ဖွင့်ပွဲ ၃ ရက်အတွင်း ၁၀% လျှော့ဈေး">
+    <label style="display:flex;align-items:center;gap:.5rem;font-weight:700;margin-top:.8rem">
+      <input type="checkbox" id="f-wishes-on" checked style="width:auto"> 💌 ဆုတောင်းစာ အပိုင်း ထည့်မည်
+    </label>
+    <p class="guest-note">ဧည့်သည်က ဆုတောင်းစာ ရေးနိုင်ပါမယ်။ ဒါပေမယ့် ဒီဖိတ်စာမှာ server မရှိလို့ ဆုတောင်းစာကို ဧည့်သည်ရဲ့ ဖုန်း/ကွန်ပျူတာထဲမှာပဲ သိမ်းထားပြီး ပွဲရှင်ဆီ အလိုအလျောက် မရောက်ပါ — ဧည့်သည်က ကူးယူပြီး Messenger/Viber ကနေ ပို့နိုင်အောင် ခလုတ် ထည့်ပေးထားပါတယ်။</p>
+
+    <h2 style="margin-top:1.3rem">💎 Premium မင်္ဂလာ Design အတွက် အပိုအချက်များ</h2>
+    <p class="guest-note">ဇာတ်လမ်းနှင့် Dress code က Premium မင်္ဂလာ Design ၃ ခု (Premium ပန်းနု / Premium နက်ပြာရွှေ / Premium စိမ်းဖျော့) ရွေးမှသာ ပေါ်ပါမယ် — စာအိတ်ဖွင့် animation ပါ ပါဝင်ပါတယ်။ ပွဲအချိန်ဇယားကတော့ Premium အပြင် အလှူ (အလှူတော် အစီအစဉ်)၊ အိမ်သစ်နှင့် ဆိုင်သစ် ဖိတ်စာတွေမှာလည်း ပေါ်ပါမယ်။ မဖြည့်ချင်ရင် အလွတ်ထားလိုက်ပါ၊ အဲဒီအပိုင်း မပေါ်ပါ။</p>
+    <label for="f-story1date">ဇာတ်လမ်း ၁ — တွေ့ဆုံချိန် <span class="hint">(ဥပမာ — ၂၀၂၂ ခုနှစ်)</span></label>
+    <input type="text" id="f-story1date">
+    <label for="f-story1">ဇာတ်လမ်း ၁ — တွေ့ဆုံပုံ အကျဉ်း</label>
+    <textarea id="f-story1"></textarea>
+    <label for="f-story2date">ဇာတ်လမ်း ၂ — ချစ်သူဖြစ်ချိန်</label>
+    <input type="text" id="f-story2date">
+    <label for="f-story2">ဇာတ်လမ်း ၂ — အကျဉ်း</label>
+    <textarea id="f-story2"></textarea>
+    <label for="f-story3date">ဇာတ်လမ်း ၃ — စေ့စပ်ချိန်</label>
+    <input type="text" id="f-story3date">
+    <label for="f-story3">ဇာတ်လမ်း ၃ — အကျဉ်း</label>
+    <textarea id="f-story3"></textarea>
+    <label for="f-timeline" id="l-timeline">ပွဲအချိန်ဇယား <span class="hint">(တစ်ကြောင်းကို တစ်ခုစီ — အချိန် | အစီအစဉ်)</span></label>
+    <textarea id="f-timeline" placeholder="နံနက် ၉:၀၀ | မင်္ဂလာအခမ်းအနား စတင်ပါမည်"></textarea>
+    <label for="f-dresscode">Dress code အရောင်များ <span class="hint">(ကော်မာခွဲပြီး ရေးပါ — ဥပမာ အနက်၊ နက်ပြာ၊ ပန်းရောင်နု၊ ရွှေရောင်)</span></label>
+    <input type="text" id="f-dresscode">
+    <label for="f-dressnote">Dress code မှတ်ချက် <span class="hint">(ဥပမာ — အဖြူရောင် ရှောင်ပေးပါ)</span></label>
+    <input type="text" id="f-dressnote">
 
     <h2 style="margin-top:1.3rem">၃။ ဓာတ်ပုံ ထည့်ပါ</h2>
     <div class="photo-box">
       <img id="photoPreview" src="images/wedding.webp" alt="ဖိတ်စာ ဓာတ်ပုံ နမူနာ">
       <input type="file" id="f-photo" accept="image/*">
       <p class="preview-note">ပုံမထည့်ရင် နမူနာ AI ပုံကို သုံးပါမယ်။ ထည့်လိုက်တဲ့ ပုံကို ဖိတ်စာဖိုင်ထဲ တိုက်ရိုက် ထည့်သွင်းပေးမှာမို့ ဖိုင်တစ်ခုတည်းနဲ့ အဆင်သင့် ဖြစ်ပါတယ်။</p>
+      <label for="f-gallery">📸 ဓာတ်ပုံ Gallery <span class="hint">(အပိုပုံ အများဆုံး ၆ ပုံ — မထည့်ရင် မပေါ်ပါ)</span></label>
+      <input type="file" id="f-gallery" accept="image/*" multiple>
+      <div id="galleryThumbs" style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem"></div>
+      <p class="preview-note">Gallery ပုံတွေကို အလိုအလျောက် ချုံ့ပြီး ဖိတ်စာဖိုင်ထဲ ထည့်သွင်းပေးပါမယ်။ ဧည့်သည်က ပုံကို နှိပ်ပြီး အကြီးကြည့်နိုင်သလို ဘယ်/ညာ ဆွဲပြီးလည်း ကြည့်နိုင်ပါတယ်။</p>
     </div>
 
     <h2 style="margin-top:1.3rem">၄။ နောက်ခံ တီးလုံး (ဖိတ်စာ ဖွင့်လိုက်တာနဲ့ တန်းပွင့်မည် 🎵)</h2>
@@ -147,6 +197,9 @@ footer a{color:#f3d98b}
         <option value="birthday">🎂 မွေးနေ့ — ပျော်ရွှင်ဖွယ်</option>
         <option value="party">✨ ပါတီ — မြူးကြွသော</option>
         <option value="graduation">🎓 ဘွဲ့ရ — ဂုဏ်ယူဖွယ်</option>
+        <option value="donation">🙏 အလှူ — အေးချမ်းသော</option>
+        <option value="housewarming">🏠 အိမ်သစ် — နွေးထွေးသော</option>
+        <option value="shop">🏪 ဆိုင်သစ် — မြူးကြွသော</option>
         <option value="custom">🎧 ကိုယ့်အသံဖိုင် တင်မည်</option>
       </select>
       <div id="musicCustomBox" style="display:none">
@@ -177,6 +230,16 @@ footer a{color:#f3d98b}
     <div class="actions">
       <button type="button" class="btn ghost" id="guestLinkBtn">🔗 အမည်ပါ link ထုတ်ပြီး ကူးယူရန်</button>
     </div>
+    <h2 style="margin-top:1.3rem">🔳 QR Code ထုတ်ရန်</h2>
+    <p class="guest-note">အပေါ်က "တင်ပြီးသား ဖိတ်စာ link" ကို ဖြည့်လိုက်ရင် QR code အလိုအလျောက် ပေါ်လာပါမယ်။ PNG ပုံ download ဆွဲပြီး စာရွက်ဖိတ်စာ၊ ဆိုင်းဘုတ်တွေမှာ print ထုတ်ထည့်နိုင်ပါတယ်။ အဲဒီ link ဖြည့်ထားပြီးမှ ဖိတ်စာဖိုင်ကို download ဆွဲရင် QR ကို ဖိတ်စာထဲမှာပါ ထည့်ပေးပါမယ်။</p>
+    <div style="text-align:center;margin:.8rem 0">
+      <canvas id="qrCanvas" width="640" height="640" style="width:200px;height:200px;background:#fff;border:1px solid #d8dee9;border-radius:12px;display:none"></canvas>
+      <p class="preview-note" id="qrHint">Link ဖြည့်လိုက်ရင် ဒီနေရာမှာ QR ပေါ်လာပါမယ်။</p>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn ghost" id="qrDownloadBtn">⬇️ QR ပုံ (PNG) download ဆွဲရန်</button>
+    </div>
+    <p class="status" id="qrStatus" role="status"></p>
     <label for="guest-link-out">ထုတ်ပြီးသား link</label>
     <input type="text" id="guest-link-out" readonly placeholder="ဒီနေရာမှာ link ပေါ်လာပါမယ်">
     <p class="status" id="guestStatus" role="status"></p>
@@ -202,6 +265,12 @@ const THEMES = {
     defaults: { title:'မင်္ဂလာဖိတ်စာ', names:'မောင်အောင်အောင် နှင့် မလှလှ', date:'2027-02-27', time:'09:00', hours:'3',
       venue:'မဟာနန္ဒာရီကျောင်းတိုက်', address:'သစ်စိမ့်ကုန်းရပ်ကွက်၊ သင်္ဃန်းကျွန်းကြီးအုပ်စု၊ မင်္ဂလာဒုံမြို့နယ်',
       maps:'https://maps.google.com/?q=Yangon', phone:'09000000000', viber:'09000000000', messenger:'your.page.name',
+      story1date:'၂၀၂၂ ခုနှစ်', story1:'မိတ်ဆွေတစ်ဦး၏ ပွဲတစ်ခုတွင် ပထမဆုံး တွေ့ဆုံခဲ့ကြပြီး စကားစမြည် ပြောရင်းမှ ရင်းနှီးလာခဲ့ကြပါတယ်။',
+      story2date:'၂၀၂၃ ခုနှစ်', story2:'အတူတူ အချိန်တွေ ကုန်ဆုံးရင်း တစ်ဦးကိုတစ်ဦး နားလည်မှုတွေ တိုးလာပြီး ချစ်သူတွေ ဖြစ်လာခဲ့ကြပါတယ်။',
+      story3date:'၂၀၂၆ ခုနှစ်', story3:'မိသားစုဝင်များ ရှေ့မှောက်တွင် လက်ထပ်ရန် ကတိပြုပြီး စေ့စပ်ခဲ့ကြပါတယ်။',
+      timeline:'နံနက် ၈:၃၀ | ဧည့်သည်များ ကြွရောက်ရန်\nနံနက် ၉:၀၀ | မင်္ဂလာအခမ်းအနား စတင်ပါမည်\nနေ့လယ် ၁၂:၀၀ | ဧည့်ခံကျွေးမွေးပါမည်\nနေ့လယ် ၁:၀၀ | အမှတ်တရ ဓာတ်ပုံ ရိုက်ကူးပါမည်',
+      parents1:'ဦးဘမောင် နှင့် ဒေါ်ခင်စိန်', parents2:'ဦးထွန်းရွှေ နှင့် ဒေါ်မယ်တင်',
+      dresscode:'နက်ပြာ၊ ပန်းရောင်နု၊ ရွှေရောင်၊ အညိုဖျော့', dressnote:'အဖြူရောင်ကို ရှောင်ပေးပါရန် မေတ္တာရပ်ခံအပ်ပါတယ်။',
       note:'နှစ်ဖက်မိဘများ၏ ကြီးမှူးမှုဖြင့် ကျင်းပမည့် ကျွန်တော်/ကျွန်မတို့၏ မင်္ဂလာပွဲသို့ တက်ရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။' }
   },
   birthday: {
@@ -227,17 +296,49 @@ const THEMES = {
       venue:'တက္ကသိုလ် ဘွဲ့နှင်းသဘင် ခန်းမ', address:'ရန်ကုန်တက္ကသိုလ် နယ်မြေ၊ ကမာရွတ်မြို့နယ်၊ ရန်ကုန်မြို့',
       maps:'https://maps.google.com/?q=Yangon', phone:'09000000000', viber:'09000000000', messenger:'your.page.name',
       note:'ဘွဲ့ရရှိခြင်း အထိမ်းအမှတ် ပွဲလေးသို့ ကြွရောက် ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။' }
+  },
+  donation: {
+    kicker: 'DONATION INVITATION', photo: 'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%271000%27%20viewBox%3D%270%200%20800%201000%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23fdf6e9%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23f3e2c2%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%271000%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Crect%20x%3D%2746%27%20y%3D%2746%27%20width%3D%27708%27%20height%3D%27908%27%20fill%3D%27none%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%274%27%2F%3E%3Crect%20x%3D%2766%27%20y%3D%2766%27%20width%3D%27668%27%20height%3D%27868%27%20fill%3D%27none%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%271.5%27%20opacity%3D%27.65%27%2F%3E%3Cpath%20d%3D%27M400%20150%20L400%20105%20M400%20105%20l-16%2030%20M400%20105%20l16%2030%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%2F%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%276%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M400%20300%20C355%20385%20355%20470%20400%20545%20C445%20470%20445%20385%20400%20300Z%27%2F%3E%3Cpath%20d%3D%27M285%20360%20C285%20455%20335%20525%20400%20545%20C375%20450%20340%20395%20285%20360Z%27%2F%3E%3Cpath%20d%3D%27M515%20360%20C515%20455%20465%20525%20400%20545%20C425%20450%20460%20395%20515%20360Z%27%2F%3E%3Cpath%20d%3D%27M215%20470%20C260%20555%20330%20590%20400%20590%20C470%20590%20540%20555%20585%20470%20C520%20505%20465%20515%20400%20515%20C335%20515%20280%20505%20215%20470Z%27%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%27M250%20700%20Q400%20645%20550%20700%27%20fill%3D%27none%27%20stroke%3D%27%238c2f2f%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M285%20745%20Q400%20700%20515%20745%27%20fill%3D%27none%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%2F%3E%3Cg%20fill%3D%27%23c9a227%27%3E%3Ccircle%20cx%3D%27400%27%20cy%3D%27862%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27352%27%20cy%3D%27862%27%20r%3D%274%27%2F%3E%3Ccircle%20cx%3D%27448%27%20cy%3D%27862%27%20r%3D%274%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E',
+    vars: '--bg:#fdf6e9;--ink:#4a2c14;--accent:#8c2f2f;--gold:#c9a227;--gold-light:#f3d98b;--card:#fffdf6;--line:#ecd9ae;--muted:#7a5c3a;--shade:rgba(90,40,15,.72)',
+    defaults: { title:'အလှူတော် ဖိတ်စာ', names:'ဦးဘမောင် နှင့် ဒေါ်ခင်စိန် မိသားစု', date:'2027-03-27', time:'08:00', hours:'4',
+      venue:'မဟာနန္ဒာရီကျောင်းတိုက်', address:'သစ်စိမ့်ကုန်းရပ်ကွက်၊ မင်္ဂလာဒုံမြို့နယ်၊ ရန်ကုန်မြို့',
+      maps:'https://maps.google.com/?q=Yangon', phone:'09000000000', viber:'09000000000', messenger:'your.page.name',
+      parents1:'မောင်အောင်အောင်', parents2:'မလှလှ',
+      timeline:'နံနက် ၈:၀၀ | ဧည့်သည်များ ကြွရောက်ရန်\nနံနက် ၈:၃၀ | တရားတော် နာယူပါမည်\nနံနက် ၁၀:၀၀ | သံဃာတော်များအား ဆွမ်းကပ်လှူပါမည်\nနေ့လယ် ၁၁:၀၀ | ဧည့်သည်များအား ဧည့်ခံကျွေးမွေးပါမည်',
+      note:'ကျွန်တော်တို့ မိသားစု၏ ရှင်ပြု နားသ အလှူတော်သို့ ကြွရောက်၍ တရားတော် နာယူကြပြီး အလှူတော်ကို ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။' }
+  },
+  housewarming: {
+    kicker: 'HOUSEWARMING INVITATION', photo: 'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%271000%27%20viewBox%3D%270%200%20800%201000%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23fdf3e7%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23f6e3cb%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%271000%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Crect%20x%3D%2746%27%20y%3D%2746%27%20width%3D%27708%27%20height%3D%27908%27%20fill%3D%27none%27%20stroke%3D%27%23c9973d%27%20stroke-width%3D%274%27%2F%3E%3Crect%20x%3D%2766%27%20y%3D%2766%27%20width%3D%27668%27%20height%3D%27868%27%20fill%3D%27none%27%20stroke%3D%27%23c9973d%27%20stroke-width%3D%271.5%27%20opacity%3D%27.65%27%2F%3E%3Cpath%20d%3D%27M400%20150%20L400%20105%20M400%20105%20l-16%2030%20M400%20105%20l16%2030%27%20stroke%3D%27%23c9973d%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%2F%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23b05c2a%27%20stroke-width%3D%278%27%20stroke-linejoin%3D%27round%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M215%20470%20L400%20300%20L585%20470%27%2F%3E%3Cpath%20d%3D%27M265%20435%20L265%20650%20L535%20650%20L535%20435%27%2F%3E%3Cpath%20d%3D%27M360%20650%20L360%20520%20L440%20520%20L440%20650%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%27400%27%20cy%3D%27415%27%20r%3D%2730%27%20fill%3D%27none%27%20stroke%3D%27%23c9973d%27%20stroke-width%3D%276%27%2F%3E%3Cpath%20d%3D%27M215%20720%20Q400%20675%20585%20720%27%20fill%3D%27none%27%20stroke%3D%27%233c6b35%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27%2F%3E%3Cg%20fill%3D%27%23c9973d%27%3E%3Ccircle%20cx%3D%27275%27%20cy%3D%27745%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%27400%27%20cy%3D%27762%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%27525%27%20cy%3D%27745%27%20r%3D%276%27%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%27%23c9973d%27%3E%3Ccircle%20cx%3D%27400%27%20cy%3D%27862%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27352%27%20cy%3D%27862%27%20r%3D%274%27%2F%3E%3Ccircle%20cx%3D%27448%27%20cy%3D%27862%27%20r%3D%274%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E',
+    vars: '--bg:#fdf3e7;--ink:#453122;--accent:#b05c2a;--gold:#c9973d;--gold-light:#f2dcb4;--card:#fffdf8;--line:#f0dbc2;--muted:#8a6a50;--shade:rgba(95,55,25,.72)',
+    defaults: { title:'အိမ်သစ်တက် မင်္ဂလာ ဖိတ်စာ', names:'ဦးထွန်းရွှေ နှင့် ဒေါ်မယ်တင် မိသားစု', date:'2027-03-28', time:'09:00', hours:'3',
+      venue:'နေအိမ်သစ်', address:'အမှတ် ၁၂၃၊ ပန်းခြံလမ်း၊ ရန်ကုန်မြို့',
+      maps:'https://maps.google.com/?q=Yangon', phone:'09000000000', viber:'09000000000', messenger:'your.page.name',
+      parents1:'ဦးထွန်းရွှေ', parents2:'ဒေါ်မယ်တင်',
+      timeline:'နံနက် ၉:၀၀ | တရားတော် နာယူပါမည်\nနံနက် ၁၀:၃၀ | ဧည့်သည်များအား ဧည့်ခံကျွေးမွေးပါမည်',
+      note:'ကျွန်တော်တို့ မိသားစု၏ အိမ်သစ်တက် မင်္ဂလာပွဲသို့ ကြွရောက် ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။' }
+  },
+  shop: {
+    kicker: 'GRAND OPENING', photo: 'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%271000%27%20viewBox%3D%270%200%20800%201000%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%2316263f%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%230d1b33%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%271000%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Crect%20x%3D%2746%27%20y%3D%2746%27%20width%3D%27708%27%20height%3D%27908%27%20fill%3D%27none%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%274%27%2F%3E%3Crect%20x%3D%2766%27%20y%3D%2766%27%20width%3D%27668%27%20height%3D%27868%27%20fill%3D%27none%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%271.5%27%20opacity%3D%27.65%27%2F%3E%3Cpath%20d%3D%27M400%20150%20L400%20105%20M400%20105%20l-16%2030%20M400%20105%20l16%2030%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%275%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%2F%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23d9b95c%27%20stroke-width%3D%278%27%20stroke-linejoin%3D%27round%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M235%20380%20L270%20300%20L530%20300%20L565%20380%27%2F%3E%3Cpath%20d%3D%27M235%20380%20a41%2041%200%200%200%2082%200%20a41%2041%200%200%200%2083%200%20a41%2041%200%200%200%2083%200%20a41%2041%200%200%200%2082%200%27%2F%3E%3Cpath%20d%3D%27M275%20455%20L275%20660%20L525%20660%20L525%20455%27%2F%3E%3Cpath%20d%3D%27M345%20660%20L345%20525%20L455%20525%20L455%20660%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%27400%27%20cy%3D%27235%27%20r%3D%2726%27%20fill%3D%27none%27%20stroke%3D%27%23d9b95c%27%20stroke-width%3D%276%27%2F%3E%3Cpath%20d%3D%27M250%20725%20L550%20725%27%20stroke%3D%27%23d9b95c%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27%2F%3E%3Cg%20fill%3D%27%23c9a227%27%3E%3Ccircle%20cx%3D%27400%27%20cy%3D%27862%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27352%27%20cy%3D%27862%27%20r%3D%274%27%2F%3E%3Ccircle%20cx%3D%27448%27%20cy%3D%27862%27%20r%3D%274%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E',
+    vars: '--bg:#101d38;--ink:#eef1f8;--accent:#d9b95c;--gold:#c9a227;--gold-light:#f3d98b;--card:#182a4d;--line:#2c4470;--muted:#a7b4cc;--shade:rgba(5,12,28,.80)',
+    defaults: { title:'ဆိုင်ဖွင့်ပွဲ ဖိတ်စာ', names:'ရွှေမြန်မာ စတိုး', date:'2027-04-03', time:'09:00', hours:'3',
+      venue:'ရွှေမြန်မာ စတိုး (ဆိုင်သစ်)', address:'အမှတ် ၄၅၆၊ ပြည်လမ်း၊ ရန်ကုန်မြို့',
+      maps:'https://maps.google.com/?q=Yangon', phone:'09000000000', viber:'09000000000', messenger:'your.page.name',
+      parents1:'ဦးကျော်ကျော်', parents2:'ကုန်စုံဆိုင်',
+      promo:'ဖွင့်ပွဲ အထူးအစီအစဉ်အဖြစ် ပထမဆုံး ၃ ရက်အတွင်း ၁၀% လျှော့ဈေး ပေးပါမည်။',
+      timeline:'နံနက် ၉:၀၀ | ဖဲကြိုးဖြတ်၍ ဆိုင်ဖွင့်ပါမည်\nနံနက် ၉:၃၀ | ဧည့်သည်များအား ဧည့်ခံကျွေးမွေးပါမည်',
+      note:'ကျွန်တော်တို့ ဆိုင်သစ် ဖွင့်ပွဲသို့ ကြွရောက် အားပေးချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။' }
   }
 };
-const DESIGNS = {"wedding": [{"effect": "petals", "id": "wedding-01", "layout": "hero", "name_my": "ပန်းရောင်ရွှေ", "pattern": "floral", "radius": "20px", "vars": {"accent": "#b3566e", "bg": "#fdf6f3", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#4a3436", "line": "#f0dcd4", "muted": "#8a6d6d", "shade": "rgba(90,40,55,.72)"}}, {"effect": "shimmer", "id": "wedding-02", "layout": "arch", "name_my": "ရွှေရောင်အဖြူ", "pattern": "rings", "radius": "32px", "vars": {"accent": "#8a6d1b", "bg": "#fffaf0", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#3d3320", "line": "#eee2c0", "muted": "#6b5d3f", "shade": "rgba(60,45,10,.72)"}}, {"effect": "sparkles", "id": "wedding-03", "layout": "glass", "name_my": "နက်ပြာရွှေ", "pattern": "dots", "radius": "24px", "vars": {"accent": "#1b2f5e", "bg": "#eef1f8", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#16233f", "line": "#d3dbee", "muted": "#55627d", "shade": "rgba(15,30,65,.72)"}}, {"effect": "leaves", "id": "wedding-04", "layout": "split", "name_my": "မြစိမ်းရွှေ", "pattern": "floral", "radius": "20px", "vars": {"accent": "#0f5c44", "bg": "#eff7f2", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#12362a", "line": "#cfe8d8", "muted": "#4f6f62", "shade": "rgba(10,60,45,.72)"}}, {"effect": "fadeup", "id": "wedding-05", "layout": "minimal", "name_my": "လာဗင်ဒါခရမ်း", "pattern": "dots", "radius": "18px", "vars": {"accent": "#6d4c9f", "bg": "#f6f2fb", "card": "#ffffff", "gold": "#a8894a", "goldLight": "#e8d5a8", "ink": "#3d2f52", "line": "#e2d6f2", "muted": "#6a5a80", "shade": "rgba(60,40,90,.72)"}}, {"effect": "slide", "id": "wedding-06", "layout": "frame", "name_my": "ကျေးလက်အညို", "pattern": "lace", "radius": "12px", "vars": {"accent": "#8a5a2b", "bg": "#faf3e7", "card": "#fffdf7", "gold": "#b07d2b", "goldLight": "#e8c98a", "ink": "#4a3520", "line": "#e8d9bd", "muted": "#7a6248", "shade": "rgba(70,45,20,.72)"}}, {"effect": "gradient", "id": "wedding-07", "layout": "minimal", "name_my": "အဖြူအနက်", "pattern": "none", "radius": "8px", "vars": {"accent": "#111111", "bg": "#ffffff", "card": "#ffffff", "gold": "#333333", "goldLight": "#e5e5e5", "ink": "#111111", "line": "#e5e5e5", "muted": "#555555", "shade": "rgba(0,0,0,.72)"}}, {"effect": "glow", "id": "wedding-08", "layout": "hero", "name_my": "ဝိုင်နီရွှေ", "pattern": "lace", "radius": "24px", "vars": {"accent": "#7a1f2e", "bg": "#fdf2f3", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#4a1f28", "line": "#efd2d6", "muted": "#7d5a60", "shade": "rgba(80,20,30,.72)"}}, {"effect": "kenburns", "id": "wedding-09", "layout": "split", "name_my": "မက်မွန်နု", "pattern": "floral", "radius": "28px", "vars": {"accent": "#a44f24", "bg": "#fff5ee", "card": "#ffffff", "gold": "#c07f2e", "goldLight": "#f7d9a8", "ink": "#5a3520", "line": "#f7ddc8", "muted": "#8a6650", "shade": "rgba(110,55,25,.72)"}}, {"effect": "shimmer", "id": "wedding-10", "layout": "glass", "name_my": "မီးခိုးရွှေ", "pattern": "rings", "radius": "20px", "vars": {"accent": "#7a5f14", "bg": "#1a1a1e", "card": "#26262c", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#f5efe0", "line": "#3d3a2e", "muted": "#c9c0a8", "shade": "rgba(0,0,0,.72)"}}, {"id": "wedding-11", "name_my": "ဆာကူရာပန်း", "layout": "arch", "effect": "petals", "pattern": "floral", "radius": "32px", "vars": {"bg": "#ffe5ec", "ink": "#500f2d", "accent": "#9d174d", "gold": "#b76e79", "goldLight": "#f4c2cd", "card": "#fffafa", "line": "#f3c6d3", "muted": "#7a3450", "shade": "rgba(74,20,40,.72)"}}, {"id": "wedding-12", "name_my": "သမုဒ္ဒရာပြာ", "layout": "hero", "effect": "gradient", "pattern": "waves", "radius": "24px", "vars": {"bg": "#062a3a", "ink": "#e6f7fb", "accent": "#0b5e75", "gold": "#d9b878", "goldLight": "#f6e3b4", "card": "#0a3a4f", "line": "#1a5a72", "muted": "#a9d6e4", "shade": "rgba(2,32,44,.72)"}}, {"id": "wedding-13", "name_my": "ဘိုဟိုမြေရောင်", "layout": "split", "effect": "leaves", "pattern": "laurel", "radius": "14px", "vars": {"bg": "#f5efe0", "ink": "#33291a", "accent": "#55652e", "gold": "#b08945", "goldLight": "#ecd9ae", "card": "#fdf8ec", "line": "#e2d3b2", "muted": "#66563a", "shade": "rgba(70,55,25,.72)"}}, {"id": "wedding-14", "name_my": "တော်ဝင်ခရမ်း", "layout": "frame", "effect": "glow", "pattern": "rings", "radius": "18px", "vars": {"bg": "#1e1033", "ink": "#f5efff", "accent": "#5b21b6", "gold": "#d4af37", "goldLight": "#f6e27a", "card": "#2d1b4e", "line": "#4c2a85", "muted": "#d8c9f7", "shade": "rgba(20,5,45,.72)"}}, {"id": "wedding-15", "name_my": "မာဘယ်မီးခိုး", "layout": "minimal", "effect": "shimmer", "pattern": "diagonal", "radius": "10px", "vars": {"bg": "#f4f4f5", "ink": "#18181b", "accent": "#3f3f46", "gold": "#8a8d93", "goldLight": "#e4e4e7", "card": "#ffffff", "line": "#d4d4d8", "muted": "#4b4b52", "shade": "rgba(24,24,27,.72)"}}, {"id": "wedding-16", "name_my": "နေဝင်ဆည်းဆာ", "layout": "split", "effect": "kenburns", "pattern": "stripes", "radius": "28px", "vars": {"bg": "#fff1e6", "ink": "#431407", "accent": "#b53a0a", "gold": "#d97706", "goldLight": "#fcd9a8", "card": "#fffaf5", "line": "#fed7aa", "muted": "#7c3f21", "shade": "rgba(90,30,5,.72)"}}, {"id": "wedding-17", "name_my": "သစ်တောစိမ်း", "layout": "arch", "effect": "leaves", "pattern": "laurel", "radius": "20px", "vars": {"bg": "#dfe8d5", "ink": "#1a2e1a", "accent": "#2d5016", "gold": "#8a7d2b", "goldLight": "#d9d29a", "card": "#f7faf2", "line": "#b8c9a3", "muted": "#3f5536", "shade": "rgba(25,50,20,.72)"}}, {"id": "wedding-18", "name_my": "ပုလဲရောင်", "layout": "glass", "effect": "stars", "pattern": "rings", "radius": "32px", "vars": {"bg": "#faf7f2", "ink": "#33302e", "accent": "#5f4b66", "gold": "#b8a184", "goldLight": "#efe3d0", "card": "#ffffff", "line": "#e7ddd0", "muted": "#655c54", "shade": "rgba(60,50,45,.72)"}}, {"id": "wedding-19", "name_my": "ရှန်ပိန်ရွှေ", "layout": "minimal", "effect": "sparkles", "pattern": "dots", "radius": "22px", "vars": {"bg": "#f7e8c3", "ink": "#33270a", "accent": "#7a4a12", "gold": "#c9a227", "goldLight": "#f7e7a8", "card": "#fff8e1", "line": "#e3cf96", "muted": "#63501f", "shade": "rgba(70,55,10,.72)"}}, {"id": "wedding-20", "name_my": "မြေထည်နီညို", "layout": "frame", "effect": "slide", "pattern": "diagonal", "radius": "16px", "vars": {"bg": "#f6e0d4", "ink": "#351a10", "accent": "#8c3b1f", "gold": "#c17c4a", "goldLight": "#eec9a8", "card": "#fff7f2", "line": "#e8bda6", "muted": "#73452f", "shade": "rgba(90,35,15,.72)"}}, {"id": "wedding-21", "name_my": "မှုန်ပြာရောင်", "layout": "split", "effect": "fadeup", "pattern": "waves", "radius": "26px", "vars": {"bg": "#e3eaf0", "ink": "#1e3448", "accent": "#3d5a78", "gold": "#8fa6b8", "goldLight": "#dbe6ef", "card": "#f7fafc", "line": "#bdcfde", "muted": "#435e76", "shade": "rgba(30,55,80,.72)"}}, {"id": "wedding-22", "name_my": "ဘာဂန်ဒီကတ္တီပါ", "layout": "arch", "effect": "glow", "pattern": "lace", "radius": "20px", "vars": {"bg": "#2b0a12", "ink": "#fbeef0", "accent": "#8e2438", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#3d1220", "line": "#5c2133", "muted": "#e8bcc4", "shade": "rgba(30,5,12,.72)"}}, {"id": "wedding-23", "name_my": "မင့်အစိမ်းနု", "layout": "hero", "effect": "balloons", "pattern": "dots", "radius": "30px", "vars": {"bg": "#dcf5e9", "ink": "#0f3d33", "accent": "#0b6b5e", "gold": "#7fb069", "goldLight": "#d8f3dc", "card": "#f2fdf8", "line": "#a7e0c6", "muted": "#335f54", "shade": "rgba(10,70,60,.72)"}}, {"id": "wedding-24", "name_my": "သန္တာရောင်", "layout": "hero", "effect": "confetti", "pattern": "confetti", "radius": "24px", "vars": {"bg": "#ffe5db", "ink": "#4a1f16", "accent": "#b93424", "gold": "#d97b4f", "goldLight": "#ffd0b8", "card": "#fff8f5", "line": "#ffc4ad", "muted": "#774233", "shade": "rgba(100,35,20,.72)"}}, {"id": "wedding-25", "name_my": "ဆင်စွယ်အစိမ်းဖျော့", "layout": "glass", "effect": "fadeup", "pattern": "laurel", "radius": "18px", "vars": {"bg": "#f7f5ec", "ink": "#2f3a2c", "accent": "#4f6349", "gold": "#a9a06b", "goldLight": "#e6e2c3", "card": "#fffff8", "line": "#d6dcc4", "muted": "#54604e", "shade": "rgba(55,70,50,.72)"}}], "birthday": [{"id": "birthday-01", "name_my": "pastel လိမ္မော်", "layout": "hero", "effect": "balloons", "pattern": "dots", "radius": "24px", "vars": {"bg": "#fff9f0", "ink": "#54453a", "accent": "#c2542f", "gold": "#e9a13b", "goldLight": "#ffe3ae", "card": "#ffffff", "line": "#f6e3cd", "muted": "#97795f", "shade": "rgba(120,60,30,.62)"}}, {"id": "birthday-02", "name_my": "ပန်းရောင် သကြားလုံး", "layout": "arch", "effect": "confetti", "pattern": "confetti", "radius": "28px", "vars": {"bg": "#fff5f8", "ink": "#5a3340", "accent": "#c2185b", "gold": "#e88bb0", "goldLight": "#ffd6e7", "card": "#ffffff", "line": "#f9dbe6", "muted": "#8f5f71", "shade": "rgba(120,30,70,.62)"}}, {"id": "birthday-03", "name_my": "မိုးပြာရောင်", "layout": "split", "effect": "balloons", "pattern": "stars", "radius": "20px", "vars": {"bg": "#f0f7ff", "ink": "#2e4256", "accent": "#1565c0", "gold": "#42a5f5", "goldLight": "#bbdefb", "card": "#ffffff", "line": "#d6e9f8", "muted": "#5f768c", "shade": "rgba(20,60,110,.62)"}}, {"id": "birthday-04", "name_my": "အစိမ်းနုရောင်", "layout": "minimal", "effect": "fadeup", "pattern": "none", "radius": "16px", "vars": {"bg": "#f0faf4", "ink": "#2f4a3e", "accent": "#00796b", "gold": "#3da58d", "goldLight": "#c8ecd9", "card": "#ffffff", "line": "#d3ecdd", "muted": "#5f7f6e", "shade": "rgba(20,90,70,.62)"}}, {"id": "birthday-05", "name_my": "ခရမ်းနုရောင်", "layout": "glass", "effect": "sparkles", "pattern": "stars", "radius": "32px", "vars": {"bg": "#f6f1ff", "ink": "#44365e", "accent": "#7b1fa2", "gold": "#ba8be0", "goldLight": "#e6d4f7", "card": "#ffffff", "line": "#e3d6f5", "muted": "#75638f", "shade": "rgba(80,40,130,.62)"}}, {"id": "birthday-06", "name_my": "နေရောင်ဝါ", "layout": "hero", "effect": "shimmer", "pattern": "dots", "radius": "24px", "vars": {"bg": "#fffbe6", "ink": "#5a4a1f", "accent": "#9c5a00", "gold": "#e6a817", "goldLight": "#ffeeb0", "card": "#ffffff", "line": "#f7e7b8", "muted": "#85713f", "shade": "rgba(130,90,10,.62)"}}, {"id": "birthday-07", "name_my": "သန္တာရောင်", "layout": "split", "effect": "slide", "pattern": "diagonal", "radius": "20px", "vars": {"bg": "#fff3f0", "ink": "#5c3630", "accent": "#bf360c", "gold": "#ff8a75", "goldLight": "#ffd0c2", "card": "#ffffff", "line": "#fadbd2", "muted": "#8f665c", "shade": "rgba(150,50,30,.62)"}}, {"id": "birthday-08", "name_my": "စိမ်းပြာ ပွဲတော်", "layout": "frame", "effect": "confetti", "pattern": "stripes", "radius": "12px", "vars": {"bg": "#eefaf9", "ink": "#23484a", "accent": "#00695c", "gold": "#26a69a", "goldLight": "#b2dfdb", "card": "#ffffff", "line": "#cdeae7", "muted": "#557a7b", "shade": "rgba(0,90,85,.62)"}}, {"id": "birthday-09", "name_my": "သက်တံရောင်", "layout": "arch", "effect": "gradient", "pattern": "confetti", "radius": "28px", "vars": {"bg": "#fff7fb", "ink": "#4a2f45", "accent": "#ad1457", "gold": "#f57c00", "goldLight": "#ffe0b2", "card": "#ffffff", "line": "#f3d9e8", "muted": "#7d5f76", "shade": "rgba(120,40,100,.62)"}}, {"id": "birthday-10", "name_my": "နက်ပြာ ရွှေရောင်", "layout": "glass", "effect": "glow", "pattern": "stars", "radius": "24px", "vars": {"bg": "#101a33", "ink": "#f5ecd7", "accent": "#8a5a00", "gold": "#e9c46a", "goldLight": "#f7e3ae", "card": "#1a2748", "line": "#2e3d66", "muted": "#b8c0d8", "shade": "rgba(5,10,25,.62)"}}, {"id": "birthday-11", "name_my": "သမုဒ္ဒရာ လှိုင်း", "layout": "hero", "effect": "slide", "pattern": "waves", "radius": "24px", "vars": {"bg": "#e6f4fb", "ink": "#123a52", "accent": "#0277bd", "gold": "#29b6f6", "goldLight": "#b3e5fc", "card": "#ffffff", "line": "#c7e6f5", "muted": "#4a6b80", "shade": "rgba(6,60,90,.62)"}}, {"id": "birthday-12", "name_my": "တောအုပ် စိမ်း", "layout": "split", "effect": "leaves", "pattern": "floral", "radius": "20px", "vars": {"bg": "#eef7ea", "ink": "#1e3d24", "accent": "#2e7d32", "gold": "#66bb6a", "goldLight": "#c8e6c9", "card": "#ffffff", "line": "#d3e8cd", "muted": "#52705a", "shade": "rgba(20,70,35,.62)"}}, {"id": "birthday-13", "name_my": "အာကာသ", "layout": "frame", "effect": "stars", "pattern": "stars", "radius": "16px", "vars": {"bg": "#0d1026", "ink": "#eef0ff", "accent": "#7c4dff", "gold": "#8e9bff", "goldLight": "#d6daff", "card": "#1a1e3f", "line": "#343a6b", "muted": "#b9bde0", "shade": "rgba(5,5,20,.62)"}}, {"id": "birthday-14", "name_my": "အတိတ်ပုံစံ", "layout": "frame", "effect": "kenburns", "pattern": "diagonal", "radius": "12px", "vars": {"bg": "#fdf3e3", "ink": "#4a2c14", "accent": "#b34700", "gold": "#e07a3f", "goldLight": "#f8d7b0", "card": "#fffaf2", "line": "#efd9bd", "muted": "#7d5c3d", "shade": "rgba(90,45,10,.62)"}}, {"id": "birthday-15", "name_my": "သကြားလုံး ပွဲတော်", "layout": "arch", "effect": "balloons", "pattern": "dots", "radius": "32px", "vars": {"bg": "#fff0f6", "ink": "#5c1f3d", "accent": "#d81b60", "gold": "#f48fb1", "goldLight": "#ffd1e3", "card": "#ffffff", "line": "#f8d3e2", "muted": "#8a546e", "shade": "rgba(140,20,80,.62)"}}, {"id": "birthday-16", "name_my": "သံပုရာ ပူစီနံ", "layout": "minimal", "effect": "leaves", "pattern": "stripes", "radius": "16px", "vars": {"bg": "#f4fbe8", "ink": "#2f4420", "accent": "#558b2f", "gold": "#c0ca33", "goldLight": "#eef3b8", "card": "#ffffff", "line": "#ddeac3", "muted": "#617550", "shade": "rgba(70,100,20,.62)"}}, {"id": "birthday-17", "name_my": "ဘယ်ရီသီး", "layout": "split", "effect": "petals", "pattern": "dots", "radius": "24px", "vars": {"bg": "#f9eef7", "ink": "#47193d", "accent": "#8e24aa", "gold": "#ba68c8", "goldLight": "#e1bee7", "card": "#ffffff", "line": "#ecd2e8", "muted": "#75506e", "shade": "rgba(100,20,90,.62)"}}, {"id": "birthday-18", "name_my": "မက်မွန်သီး", "layout": "arch", "effect": "petals", "pattern": "lace", "radius": "28px", "vars": {"bg": "#fff4ec", "ink": "#59331f", "accent": "#c7512c", "gold": "#ffab91", "goldLight": "#ffdfd1", "card": "#ffffff", "line": "#f7dcc9", "muted": "#8a6650", "shade": "rgba(140,70,30,.62)"}}, {"id": "birthday-19", "name_my": "ရေစိမ်းပြာ", "layout": "glass", "effect": "gradient", "pattern": "waves", "radius": "28px", "vars": {"bg": "#e8fafc", "ink": "#17454d", "accent": "#00838f", "gold": "#26c6da", "goldLight": "#b2ebf2", "card": "#ffffff", "line": "#c6ecef", "muted": "#4f7379", "shade": "rgba(0,90,100,.62)"}}, {"id": "birthday-20", "name_my": "ခရမ်းနု အိပ်မက်", "layout": "hero", "effect": "sparkles", "pattern": "floral", "radius": "32px", "vars": {"bg": "#f5efff", "ink": "#3d2b5c", "accent": "#6a3fb5", "gold": "#b39ddb", "goldLight": "#e2d4f7", "card": "#ffffff", "line": "#e0d2f5", "muted": "#6f5d8f", "shade": "rgba(80,50,140,.62)"}}, {"id": "birthday-21", "name_my": "ချောကလက်", "layout": "minimal", "effect": "glow", "pattern": "rings", "radius": "16px", "vars": {"bg": "#f7efe8", "ink": "#3e2723", "accent": "#6d3b1f", "gold": "#a9714b", "goldLight": "#e6cbb3", "card": "#fffaf5", "line": "#e8d5c3", "muted": "#755a4d", "shade": "rgba(60,35,20,.62)"}}, {"id": "birthday-22", "name_my": "စတော်ဘယ်ရီ နို့", "layout": "split", "effect": "confetti", "pattern": "lace", "radius": "24px", "vars": {"bg": "#fff5f7", "ink": "#5a2436", "accent": "#c21847", "gold": "#f48aa5", "goldLight": "#ffd6e0", "card": "#ffffff", "line": "#f6d6de", "muted": "#8a5a68", "shade": "rgba(140,30,60,.62)"}}, {"id": "birthday-23", "name_my": "နေသာ ကမ်းခြေ", "layout": "hero", "effect": "kenburns", "pattern": "stripes", "radius": "20px", "vars": {"bg": "#fff8e1", "ink": "#544012", "accent": "#b26a00", "gold": "#ffb300", "goldLight": "#ffe082", "card": "#ffffff", "line": "#f2e2b3", "muted": "#7d6a3a", "shade": "rgba(130,90,0,.62)"}}, {"id": "birthday-24", "name_my": "ဂလက်ဆီ ကြယ်များ", "layout": "glass", "effect": "stars", "pattern": "stars", "radius": "24px", "vars": {"bg": "#120826", "ink": "#f2eaff", "accent": "#7e57c2", "gold": "#b39ddb", "goldLight": "#e6dcff", "card": "#221040", "line": "#3d2566", "muted": "#c3b3e0", "shade": "rgba(10,0,30,.62)"}}, {"id": "birthday-25", "name_my": "မြစိမ်း ပွဲတော်", "layout": "frame", "effect": "sparkles", "pattern": "laurel", "radius": "12px", "vars": {"bg": "#e9f7f0", "ink": "#123d2c", "accent": "#00695c", "gold": "#2ebf8f", "goldLight": "#b9ecd6", "card": "#ffffff", "line": "#cdeadd", "muted": "#4a7260", "shade": "rgba(0,80,60,.62)"}}], "party": [{"effect": "stars", "id": "party-01", "layout": "hero", "name_my": "navy ရွှေ", "pattern": "stars", "radius": "16px", "vars": {"accent": "#8a6d14", "bg": "#0d1b33", "card": "#16263f", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#e8ecf5", "line": "#2a3d5c", "muted": "#a7b4cc", "shade": "rgba(5,12,28,.78)"}}, {"effect": "sparkles", "id": "party-02", "layout": "frame", "name_my": "အနက်ရောင် ရွှေပွဲတော်", "pattern": "none", "radius": "4px", "vars": {"accent": "#96700f", "bg": "#0b0b0d", "card": "#17171c", "gold": "#d4af37", "goldLight": "#f6e27a", "ink": "#f7eed3", "line": "#3a3528", "muted": "#c2b9a4", "shade": "rgba(0,0,0,.82)"}}, {"effect": "glow", "id": "party-03", "layout": "glass", "name_my": "ခရမ်း နီယွန်", "pattern": "dots", "radius": "24px", "vars": {"accent": "#7c3aed", "bg": "#1a0b2e", "card": "#221040", "gold": "#c084fc", "goldLight": "#e9d5ff", "ink": "#f3eaff", "line": "#4c2a85", "muted": "#cdbcf5", "shade": "rgba(20,5,45,.78)"}}, {"effect": "confetti", "id": "party-04", "layout": "split", "name_my": "စိမ်းပြာ အပူပိုင်း", "pattern": "waves", "radius": "20px", "vars": {"accent": "#0f766e", "bg": "#e6f7f4", "card": "#ffffff", "gold": "#d97706", "goldLight": "#fcd34d", "ink": "#0b3b3a", "line": "#bfe6df", "muted": "#406b67", "shade": "rgba(4,47,46,.72)"}}, {"effect": "shimmer", "id": "party-05", "layout": "arch", "name_my": "ဝိုင်နီရောင်", "pattern": "diagonal", "radius": "28px", "vars": {"accent": "#c22a4d", "bg": "#330d18", "card": "#3d1220", "gold": "#d4a017", "goldLight": "#f3d98b", "ink": "#fbe9ec", "line": "#6b2a3d", "muted": "#e0b7c1", "shade": "rgba(35,5,14,.8)"}}, {"effect": "gradient", "id": "party-06", "layout": "hero", "name_my": "မြကျောက်စိမ်း", "pattern": "grid", "radius": "18px", "vars": {"accent": "#047857", "bg": "#06231c", "card": "#0a2a22", "gold": "#c9a227", "goldLight": "#a7f3d0", "ink": "#e6f5ef", "line": "#1f5245", "muted": "#a9cbbf", "shade": "rgba(3,25,20,.8)"}}, {"effect": "kenburns", "id": "party-07", "layout": "split", "name_my": "နေဝင်လိမ္မော်", "pattern": "waves", "radius": "22px", "vars": {"accent": "#c2410c", "bg": "#2a120b", "card": "#34180f", "gold": "#f59e0b", "goldLight": "#fde68a", "ink": "#fff1e6", "line": "#63331f", "muted": "#e7c3ae", "shade": "rgba(40,14,5,.78)"}}, {"effect": "glow", "id": "party-08", "layout": "glass", "name_my": "ပန်းရောင် နီယွန်", "pattern": "stars", "radius": "26px", "vars": {"accent": "#db2777", "bg": "#250a1c", "card": "#3a122c", "gold": "#f472b6", "goldLight": "#fbcfe8", "ink": "#ffeaf5", "line": "#62254b", "muted": "#ecbcd4", "shade": "rgba(35,6,26,.8)"}}, {"effect": "fadeup", "id": "party-09", "layout": "frame", "name_my": "တော်ဝင်အပြာ", "pattern": "grid", "radius": "12px", "vars": {"accent": "#1d4ed8", "bg": "#eaf0ff", "card": "#ffffff", "gold": "#b8860b", "goldLight": "#f3d98b", "ink": "#162a6b", "line": "#c3d2f5", "muted": "#46598c", "shade": "rgba(18,38,102,.72)"}}, {"effect": "balloons", "id": "party-10", "layout": "minimal", "name_my": "အဖြူ ရိုးရှင်း", "pattern": "dots", "radius": "14px", "vars": {"accent": "#6d28d9", "bg": "#ffffff", "card": "#f7f7fa", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#1f2430", "line": "#e2e2ea", "muted": "#5b6272", "shade": "rgba(31,36,48,.62)"}}, {"effect": "sparkles", "id": "party-11", "layout": "split", "name_my": "ဒစ်စကို မီးရောင်စုံ", "pattern": "confetti", "radius": "20px", "vars": {"accent": "#06b6d4", "bg": "#1f0518", "card": "#2e0a33", "gold": "#f0abfc", "goldLight": "#f5d0fe", "ink": "#fdf4ff", "line": "#5b2a6e", "muted": "#dcb8ec", "shade": "rgba(18,4,31,.8)"}}, {"effect": "slide", "id": "party-12", "layout": "frame", "name_my": "ရက်ထရို ရှေးဟောင်းစတိုင်", "pattern": "stripes", "radius": "6px", "vars": {"accent": "#c2410c", "bg": "#fdf3e3", "card": "#fffaf0", "gold": "#b45309", "goldLight": "#fcd34d", "ink": "#4a2c14", "line": "#ecd9b8", "muted": "#7a5a3a", "shade": "rgba(74,44,20,.65)"}}, {"effect": "fadeup", "id": "party-13", "layout": "arch", "name_my": "ကမ်းခြေ လေညင်း", "pattern": "waves", "radius": "24px", "vars": {"accent": "#0891b2", "bg": "#e0f7fa", "card": "#ffffff", "gold": "#b45309", "goldLight": "#fde68a", "ink": "#064e5a", "line": "#a5e3ec", "muted": "#3d6b74", "shade": "rgba(6,78,90,.65)"}}, {"effect": "petals", "id": "party-14", "layout": "hero", "name_my": "ဥယျာဉ် ပန်းခင်း", "pattern": "floral", "radius": "18px", "vars": {"accent": "#4d7c0f", "bg": "#f2f8ec", "card": "#ffffff", "gold": "#a16207", "goldLight": "#fde68a", "ink": "#24401c", "line": "#d3e4c3", "muted": "#55704a", "shade": "rgba(36,64,28,.65)"}}, {"effect": "shimmer", "id": "party-15", "layout": "arch", "name_my": "မျက်နှာဖုံး လျှို့ဝှက်ပွဲ", "pattern": "lace", "radius": "28px", "vars": {"accent": "#9d174d", "bg": "#14060d", "card": "#22101a", "gold": "#d4af37", "goldLight": "#f6e27a", "ink": "#f9e8ee", "line": "#4a2436", "muted": "#d9b3c2", "shade": "rgba(10,2,6,.85)"}}, {"effect": "stars", "id": "party-16", "layout": "glass", "name_my": "နဂါးငွေ့တန်း ကြယ်စုံ", "pattern": "stars", "radius": "22px", "vars": {"accent": "#6366f1", "bg": "#050816", "card": "#0d1230", "gold": "#a5b4fc", "goldLight": "#e0e7ff", "ink": "#eef0ff", "line": "#2a3170", "muted": "#b3baf0", "shade": "rgba(3,5,20,.82)"}}, {"effect": "glow", "id": "party-17", "layout": "minimal", "name_my": "နီယွန် အစိမ်း", "pattern": "grid", "radius": "10px", "vars": {"accent": "#22c55e", "bg": "#03140a", "card": "#0a2e1c", "gold": "#4ade80", "goldLight": "#bbf7d0", "ink": "#eafff2", "line": "#14532d", "muted": "#a7d8bb", "shade": "rgba(2,20,10,.82)"}}, {"effect": "gradient", "id": "party-18", "layout": "hero", "name_my": "နေဝင်ချိန် ခေါင်မိုး", "pattern": "diagonal", "radius": "16px", "vars": {"accent": "#ea580c", "bg": "#2b0f1e", "card": "#3a1626", "gold": "#fb923c", "goldLight": "#fed7aa", "ink": "#fff3e8", "line": "#6b3049", "muted": "#e8bfae", "shade": "rgba(43,15,30,.78)"}}, {"effect": "kenburns", "id": "party-19", "layout": "split", "name_my": "ဂျက်ဇ် ည", "pattern": "diagonal", "radius": "8px", "vars": {"accent": "#b45309", "bg": "#1a140d", "card": "#26201a", "gold": "#d4a017", "goldLight": "#f3d98b", "ink": "#f5ecd7", "line": "#453b2c", "muted": "#cbbfa3", "shade": "rgba(10,8,6,.85)"}}, {"effect": "leaves", "id": "party-20", "layout": "glass", "name_my": "အပူပိုင်း ညအလှ", "pattern": "floral", "radius": "26px", "vars": {"accent": "#14b8a6", "bg": "#04201f", "card": "#07302c", "gold": "#f59e0b", "goldLight": "#fde68a", "ink": "#e6fff8", "line": "#155e52", "muted": "#a3d9cc", "shade": "rgba(2,32,31,.8)"}}, {"effect": "shimmer", "id": "party-21", "layout": "minimal", "name_my": "ငွေရောင် တောက်ပမှု", "pattern": "rings", "radius": "14px", "vars": {"accent": "#64748b", "bg": "#f1f5f9", "card": "#ffffff", "gold": "#94a3b8", "goldLight": "#e2e8f0", "ink": "#1e293b", "line": "#cbd5e1", "muted": "#52627a", "shade": "rgba(30,41,59,.6)"}}, {"effect": "glow", "id": "party-22", "layout": "hero", "name_my": "ပတ္တမြား အနီ", "pattern": "laurel", "radius": "12px", "vars": {"accent": "#e11d48", "bg": "#2b0510", "card": "#3d0a18", "gold": "#e8b64c", "goldLight": "#fde9c8", "ink": "#ffeef2", "line": "#6d1f33", "muted": "#e5b3bf", "shade": "rgba(30,3,10,.82)"}}, {"effect": "slide", "id": "party-23", "layout": "arch", "name_my": "နီလာ အပြာ", "pattern": "laurel", "radius": "20px", "vars": {"accent": "#2563eb", "bg": "#04122e", "card": "#0a1f4d", "gold": "#d4af37", "goldLight": "#f6e27a", "ink": "#eaf1ff", "line": "#1e3a7a", "muted": "#aec6f2", "shade": "rgba(3,10,32,.82)"}}, {"effect": "balloons", "id": "party-24", "layout": "split", "name_my": "ကာနီဗယ် ပွဲတော်", "pattern": "confetti", "radius": "24px", "vars": {"accent": "#db2777", "bg": "#fff7e6", "card": "#ffffff", "gold": "#d97706", "goldLight": "#fcd34d", "ink": "#571c3d", "line": "#f3d9c8", "muted": "#7a5566", "shade": "rgba(87,28,61,.65)"}}, {"effect": "stars", "id": "party-25", "layout": "minimal", "name_my": "လရောင် ညဉ့်", "pattern": "dots", "radius": "16px", "vars": {"accent": "#818cf8", "bg": "#0b1226", "card": "#141d38", "gold": "#c7d2fe", "goldLight": "#e0e7ff", "ink": "#eef2ff", "line": "#2c3a63", "muted": "#b6c2e2", "shade": "rgba(6,10,26,.8)"}}], "graduation": [{"effect": "confetti", "id": "graduation-01", "layout": "hero", "name_my": "အစိမ်းရွှေ", "pattern": "diagonal", "radius": "18px", "vars": {"accent": "#1e5c3f", "bg": "#f4f8f4", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#2e4034", "line": "#d8e6d8", "muted": "#6d8574", "shade": "rgba(10,45,28,.72)"}}, {"effect": "sparkles", "id": "graduation-02", "layout": "split", "name_my": "ပညာရေးအပြာနက်", "pattern": "laurel", "radius": "14px", "vars": {"accent": "#17365d", "bg": "#eef2f8", "card": "#ffffff", "gold": "#c5a253", "goldLight": "#eed9a4", "ink": "#1d2b45", "line": "#cfdaea", "muted": "#5d6f88", "shade": "rgba(10,28,54,.74)"}}, {"effect": "shimmer", "id": "graduation-03", "layout": "arch", "name_my": "နီညိုရွှေ", "pattern": "dots", "radius": "28px", "vars": {"accent": "#6e1423", "bg": "#faf2f1", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f0d48a", "ink": "#44252a", "line": "#e8d2d0", "muted": "#85646a", "shade": "rgba(62,10,20,.74)"}}, {"effect": "stars", "id": "graduation-04", "layout": "glass", "name_my": "တော်ဝင်ခရမ်း", "pattern": "none", "radius": "22px", "vars": {"accent": "#4b2a7a", "bg": "#f4f0fa", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#ecd28f", "ink": "#33244d", "line": "#ddd2ef", "muted": "#72638c", "shade": "rgba(38,18,72,.74)"}}, {"effect": "glow", "id": "graduation-05", "layout": "minimal", "name_my": "အနက်ရွှေ", "pattern": "none", "radius": "10px", "vars": {"accent": "#1c1a17", "bg": "#f5f3ee", "card": "#ffffff", "gold": "#b8912f", "goldLight": "#ecd28f", "ink": "#211f1c", "line": "#ded8cb", "muted": "#71695c", "shade": "rgba(12,11,9,.78)"}}, {"effect": "confetti", "id": "graduation-06", "layout": "frame", "name_my": "ကောင်းကင်ပြာ", "pattern": "stripes", "radius": "16px", "vars": {"accent": "#1d5f86", "bg": "#edf6fc", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#1e3a4d", "line": "#c8e0ef", "muted": "#5e7d90", "shade": "rgba(12,52,78,.72)"}}, {"effect": "sparkles", "id": "graduation-07", "layout": "hero", "name_my": "ကြက်သွေးနီ", "pattern": "grid", "radius": "18px", "vars": {"accent": "#8f1d2c", "bg": "#fdf1f1", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f0d48a", "ink": "#471f24", "line": "#efcfd2", "muted": "#8a6469", "shade": "rgba(82,12,22,.74)"}}, {"effect": "gradient", "id": "graduation-08", "layout": "split", "name_my": "စိမ်းပြာရွှေ", "pattern": "diagonal", "radius": "20px", "vars": {"accent": "#0f5f5c", "bg": "#edf7f5", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#1f3d3a", "line": "#c9e3de", "muted": "#5d7f7a", "shade": "rgba(8,54,51,.74)"}}, {"effect": "fadeup", "id": "graduation-09", "layout": "arch", "name_my": "ရှေးဟောင်းခရင်မ်", "pattern": "laurel", "radius": "26px", "vars": {"accent": "#6b4a2b", "bg": "#faf5ea", "card": "#fffdf7", "gold": "#b8912f", "goldLight": "#ecd9a8", "ink": "#453423", "line": "#e6d9bf", "muted": "#857159", "shade": "rgba(66,44,24,.74)"}}, {"effect": "kenburns", "id": "graduation-10", "layout": "glass", "name_my": "ခဲမည်းရွှေ", "pattern": "dots", "radius": "18px", "vars": {"accent": "#333333", "bg": "#f1f1f0", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#2b2b2b", "line": "#d9d9d6", "muted": "#6f6f6c", "shade": "rgba(24,24,24,.78)"}}, {"effect": "shimmer", "id": "graduation-11", "layout": "frame", "name_my": "အောက်စဖို့ဒ်", "pattern": "laurel", "radius": "12px", "vars": {"accent": "#1b2f52", "bg": "#eef1f6", "card": "#ffffff", "gold": "#7a5c14", "goldLight": "#e8d193", "ink": "#16233a", "line": "#cbd6e6", "muted": "#475a74", "shade": "rgba(13,26,48,.76)"}}, {"effect": "leaves", "id": "graduation-12", "layout": "arch", "name_my": "အိုင်ဗီအစိမ်း", "pattern": "floral", "radius": "30px", "vars": {"accent": "#24512e", "bg": "#eef5ec", "card": "#ffffff", "gold": "#755a12", "goldLight": "#e9d391", "ink": "#1d3320", "line": "#cfe0cb", "muted": "#47624c", "shade": "rgba(16,48,24,.74)"}}, {"effect": "gradient", "id": "graduation-13", "layout": "hero", "name_my": "နေထွက်ချိန်", "pattern": "waves", "radius": "24px", "vars": {"accent": "#9a3d0f", "bg": "#fff4e6", "card": "#fffdf8", "gold": "#8a5a08", "goldLight": "#f6d48a", "ink": "#4a2a12", "line": "#f0d9b8", "muted": "#7a5535", "shade": "rgba(88,38,8,.72)"}}, {"effect": "slide", "id": "graduation-14", "layout": "split", "name_my": "သမုဒ္ဒရာ ပညာရှင်", "pattern": "rings", "radius": "18px", "vars": {"accent": "#0f4d6b", "bg": "#e8f3f8", "card": "#ffffff", "gold": "#6f5a10", "goldLight": "#e8d69a", "ink": "#12303f", "line": "#bfd9e6", "muted": "#426273", "shade": "rgba(7,48,68,.74)"}}, {"effect": "stars", "id": "graduation-15", "layout": "glass", "name_my": "တော်ဝင် ရေတပ်ပြာ ငွေရောင်", "pattern": "dots", "radius": "20px", "vars": {"accent": "#1e3465", "bg": "#e9edf5", "card": "#ffffff", "gold": "#5b6575", "goldLight": "#d7dee9", "ink": "#141f36", "line": "#c6d0e2", "muted": "#4c5a72", "shade": "rgba(12,24,52,.78)"}}, {"effect": "leaves", "id": "graduation-16", "layout": "minimal", "name_my": "သစ်တော အစိမ်းနက်", "pattern": "laurel", "radius": "8px", "vars": {"accent": "#173d28", "bg": "#edf3ed", "card": "#fcfefc", "gold": "#6e5510", "goldLight": "#e3cf8d", "ink": "#1a2e1e", "line": "#c9dbc9", "muted": "#445e49", "shade": "rgba(10,38,20,.76)"}}, {"effect": "confetti", "id": "graduation-17", "layout": "frame", "name_my": "ပယင်း", "pattern": "diagonal", "radius": "16px", "vars": {"accent": "#7c4a06", "bg": "#fdf3df", "card": "#fffdf6", "gold": "#7a5205", "goldLight": "#f2d38b", "ink": "#402a08", "line": "#ecd9ac", "muted": "#705631", "shade": "rgba(74,44,4,.74)"}}, {"effect": "petals", "id": "graduation-18", "layout": "arch", "name_my": "ဇီးခရမ်း", "pattern": "lace", "radius": "32px", "vars": {"accent": "#5e2450", "bg": "#f7edf4", "card": "#ffffff", "gold": "#755a12", "goldLight": "#ecd49a", "ink": "#3a1e33", "line": "#e3cadd", "muted": "#6b4a62", "shade": "rgba(56,18,48,.74)"}}, {"effect": "fadeup", "id": "graduation-19", "layout": "split", "name_my": "စိမ်းပြာ ခေတ်မီ", "pattern": "grid", "radius": "14px", "vars": {"accent": "#0b5a52", "bg": "#e6f5f3", "card": "#ffffff", "gold": "#6d5810", "goldLight": "#e6d48f", "ink": "#10332f", "line": "#bfe0da", "muted": "#3f655f", "shade": "rgba(6,52,48,.74)"}}, {"effect": "shimmer", "id": "graduation-20", "layout": "minimal", "name_my": "ရိုးရာ အဖြူရောင်", "pattern": "none", "radius": "6px", "vars": {"accent": "#2b3a55", "bg": "#fbfbf9", "card": "#ffffff", "gold": "#7a5f14", "goldLight": "#ead9a3", "ink": "#222222", "line": "#e2e2dc", "muted": "#5a5a55", "shade": "rgba(30,30,30,.72)"}}, {"effect": "petals", "id": "graduation-21", "layout": "hero", "name_my": "နီညို ခရင်မ်", "pattern": "floral", "radius": "26px", "vars": {"accent": "#6d1f2e", "bg": "#faf0e8", "card": "#fffaf2", "gold": "#7a5a10", "goldLight": "#eed49a", "ink": "#3d1a20", "line": "#e8cfc4", "muted": "#73505a", "shade": "rgba(66,16,26,.74)"}}, {"effect": "slide", "id": "graduation-22", "layout": "glass", "name_my": "ကျောက်လွှာ ခဲပြာ", "pattern": "diagonal", "radius": "18px", "vars": {"accent": "#3d4c5e", "bg": "#eceff2", "card": "#ffffff", "gold": "#6b5a18", "goldLight": "#e0d29a", "ink": "#232c36", "line": "#cbd3dc", "muted": "#4f5d6c", "shade": "rgba(28,38,50,.76)"}}, {"effect": "glow", "id": "graduation-23", "layout": "frame", "name_my": "ရွှေလော်ရယ် အနက်", "pattern": "laurel", "radius": "20px", "vars": {"accent": "#e3c878", "bg": "#17150f", "card": "#221f16", "gold": "#d9b95c", "goldLight": "#f3e2a8", "ink": "#f5edd8", "line": "#4a4230", "muted": "#cbbfa3", "shade": "rgba(10,9,6,.80)"}}, {"effect": "balloons", "id": "graduation-24", "layout": "hero", "name_my": "ကောင်းကင် စိမ်းနု", "pattern": "confetti", "radius": "28px", "vars": {"accent": "#0f5f6e", "bg": "#e8f7f2", "card": "#ffffff", "gold": "#6f5a10", "goldLight": "#e9d894", "ink": "#173a36", "line": "#bfe3d8", "muted": "#41665e", "shade": "rgba(10,64,70,.72)"}}, {"effect": "sparkles", "id": "graduation-25", "layout": "split", "name_my": "မီးသွေး နှင်းဆီ", "pattern": "stripes", "radius": "16px", "vars": {"accent": "#5c2e3e", "bg": "#f6eff1", "card": "#ffffff", "gold": "#7a5c14", "goldLight": "#ecd6a0", "ink": "#2b2326", "line": "#e0ccd2", "muted": "#66525a", "shade": "rgba(42,28,34,.78)"}}]};
-const FIELDS = ['title','names','date','time','hours','venue','address','maps','phone','viber','messenger','note'];
+const DESIGNS = {"wedding": [{"effect": "petals", "id": "wedding-01", "layout": "hero", "name_my": "ပန်းရောင်ရွှေ", "pattern": "floral", "radius": "20px", "vars": {"accent": "#b3566e", "bg": "#fdf6f3", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#4a3436", "line": "#f0dcd4", "muted": "#8a6d6d", "shade": "rgba(90,40,55,.72)"}}, {"effect": "shimmer", "id": "wedding-02", "layout": "arch", "name_my": "ရွှေရောင်အဖြူ", "pattern": "rings", "radius": "32px", "vars": {"accent": "#8a6d1b", "bg": "#fffaf0", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#3d3320", "line": "#eee2c0", "muted": "#6b5d3f", "shade": "rgba(60,45,10,.72)"}}, {"effect": "sparkles", "id": "wedding-03", "layout": "glass", "name_my": "နက်ပြာရွှေ", "pattern": "dots", "radius": "24px", "vars": {"accent": "#1b2f5e", "bg": "#eef1f8", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#16233f", "line": "#d3dbee", "muted": "#55627d", "shade": "rgba(15,30,65,.72)"}}, {"effect": "leaves", "id": "wedding-04", "layout": "split", "name_my": "မြစိမ်းရွှေ", "pattern": "floral", "radius": "20px", "vars": {"accent": "#0f5c44", "bg": "#eff7f2", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#12362a", "line": "#cfe8d8", "muted": "#4f6f62", "shade": "rgba(10,60,45,.72)"}}, {"effect": "fadeup", "id": "wedding-05", "layout": "minimal", "name_my": "လာဗင်ဒါခရမ်း", "pattern": "dots", "radius": "18px", "vars": {"accent": "#6d4c9f", "bg": "#f6f2fb", "card": "#ffffff", "gold": "#a8894a", "goldLight": "#e8d5a8", "ink": "#3d2f52", "line": "#e2d6f2", "muted": "#6a5a80", "shade": "rgba(60,40,90,.72)"}}, {"effect": "slide", "id": "wedding-06", "layout": "frame", "name_my": "ကျေးလက်အညို", "pattern": "lace", "radius": "12px", "vars": {"accent": "#8a5a2b", "bg": "#faf3e7", "card": "#fffdf7", "gold": "#b07d2b", "goldLight": "#e8c98a", "ink": "#4a3520", "line": "#e8d9bd", "muted": "#7a6248", "shade": "rgba(70,45,20,.72)"}}, {"effect": "gradient", "id": "wedding-07", "layout": "minimal", "name_my": "အဖြူအနက်", "pattern": "none", "radius": "8px", "vars": {"accent": "#111111", "bg": "#ffffff", "card": "#ffffff", "gold": "#333333", "goldLight": "#e5e5e5", "ink": "#111111", "line": "#e5e5e5", "muted": "#555555", "shade": "rgba(0,0,0,.72)"}}, {"effect": "glow", "id": "wedding-08", "layout": "hero", "name_my": "ဝိုင်နီရွှေ", "pattern": "lace", "radius": "24px", "vars": {"accent": "#7a1f2e", "bg": "#fdf2f3", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#4a1f28", "line": "#efd2d6", "muted": "#7d5a60", "shade": "rgba(80,20,30,.72)"}}, {"effect": "kenburns", "id": "wedding-09", "layout": "split", "name_my": "မက်မွန်နု", "pattern": "floral", "radius": "28px", "vars": {"accent": "#a44f24", "bg": "#fff5ee", "card": "#ffffff", "gold": "#c07f2e", "goldLight": "#f7d9a8", "ink": "#5a3520", "line": "#f7ddc8", "muted": "#8a6650", "shade": "rgba(110,55,25,.72)"}}, {"effect": "shimmer", "id": "wedding-10", "layout": "glass", "name_my": "မီးခိုးရွှေ", "pattern": "rings", "radius": "20px", "vars": {"accent": "#7a5f14", "bg": "#1a1a1e", "card": "#26262c", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#f5efe0", "line": "#3d3a2e", "muted": "#c9c0a8", "shade": "rgba(0,0,0,.72)"}}, {"id": "wedding-11", "name_my": "ဆာကူရာပန်း", "layout": "arch", "effect": "petals", "pattern": "floral", "radius": "32px", "vars": {"bg": "#ffe5ec", "ink": "#500f2d", "accent": "#9d174d", "gold": "#b76e79", "goldLight": "#f4c2cd", "card": "#fffafa", "line": "#f3c6d3", "muted": "#7a3450", "shade": "rgba(74,20,40,.72)"}}, {"id": "wedding-12", "name_my": "သမုဒ္ဒရာပြာ", "layout": "hero", "effect": "gradient", "pattern": "waves", "radius": "24px", "vars": {"bg": "#062a3a", "ink": "#e6f7fb", "accent": "#0b5e75", "gold": "#d9b878", "goldLight": "#f6e3b4", "card": "#0a3a4f", "line": "#1a5a72", "muted": "#a9d6e4", "shade": "rgba(2,32,44,.72)"}}, {"id": "wedding-13", "name_my": "ဘိုဟိုမြေရောင်", "layout": "split", "effect": "leaves", "pattern": "laurel", "radius": "14px", "vars": {"bg": "#f5efe0", "ink": "#33291a", "accent": "#55652e", "gold": "#b08945", "goldLight": "#ecd9ae", "card": "#fdf8ec", "line": "#e2d3b2", "muted": "#66563a", "shade": "rgba(70,55,25,.72)"}}, {"id": "wedding-14", "name_my": "တော်ဝင်ခရမ်း", "layout": "frame", "effect": "glow", "pattern": "rings", "radius": "18px", "vars": {"bg": "#1e1033", "ink": "#f5efff", "accent": "#5b21b6", "gold": "#d4af37", "goldLight": "#f6e27a", "card": "#2d1b4e", "line": "#4c2a85", "muted": "#d8c9f7", "shade": "rgba(20,5,45,.72)"}}, {"id": "wedding-15", "name_my": "မာဘယ်မီးခိုး", "layout": "minimal", "effect": "shimmer", "pattern": "diagonal", "radius": "10px", "vars": {"bg": "#f4f4f5", "ink": "#18181b", "accent": "#3f3f46", "gold": "#8a8d93", "goldLight": "#e4e4e7", "card": "#ffffff", "line": "#d4d4d8", "muted": "#4b4b52", "shade": "rgba(24,24,27,.72)"}}, {"id": "wedding-16", "name_my": "နေဝင်ဆည်းဆာ", "layout": "split", "effect": "kenburns", "pattern": "stripes", "radius": "28px", "vars": {"bg": "#fff1e6", "ink": "#431407", "accent": "#b53a0a", "gold": "#d97706", "goldLight": "#fcd9a8", "card": "#fffaf5", "line": "#fed7aa", "muted": "#7c3f21", "shade": "rgba(90,30,5,.72)"}}, {"id": "wedding-17", "name_my": "သစ်တောစိမ်း", "layout": "arch", "effect": "leaves", "pattern": "laurel", "radius": "20px", "vars": {"bg": "#dfe8d5", "ink": "#1a2e1a", "accent": "#2d5016", "gold": "#8a7d2b", "goldLight": "#d9d29a", "card": "#f7faf2", "line": "#b8c9a3", "muted": "#3f5536", "shade": "rgba(25,50,20,.72)"}}, {"id": "wedding-18", "name_my": "ပုလဲရောင်", "layout": "glass", "effect": "stars", "pattern": "rings", "radius": "32px", "vars": {"bg": "#faf7f2", "ink": "#33302e", "accent": "#5f4b66", "gold": "#b8a184", "goldLight": "#efe3d0", "card": "#ffffff", "line": "#e7ddd0", "muted": "#655c54", "shade": "rgba(60,50,45,.72)"}}, {"id": "wedding-19", "name_my": "ရှန်ပိန်ရွှေ", "layout": "minimal", "effect": "sparkles", "pattern": "dots", "radius": "22px", "vars": {"bg": "#f7e8c3", "ink": "#33270a", "accent": "#7a4a12", "gold": "#c9a227", "goldLight": "#f7e7a8", "card": "#fff8e1", "line": "#e3cf96", "muted": "#63501f", "shade": "rgba(70,55,10,.72)"}}, {"id": "wedding-20", "name_my": "မြေထည်နီညို", "layout": "frame", "effect": "slide", "pattern": "diagonal", "radius": "16px", "vars": {"bg": "#f6e0d4", "ink": "#351a10", "accent": "#8c3b1f", "gold": "#c17c4a", "goldLight": "#eec9a8", "card": "#fff7f2", "line": "#e8bda6", "muted": "#73452f", "shade": "rgba(90,35,15,.72)"}}, {"id": "wedding-21", "name_my": "မှုန်ပြာရောင်", "layout": "split", "effect": "fadeup", "pattern": "waves", "radius": "26px", "vars": {"bg": "#e3eaf0", "ink": "#1e3448", "accent": "#3d5a78", "gold": "#8fa6b8", "goldLight": "#dbe6ef", "card": "#f7fafc", "line": "#bdcfde", "muted": "#435e76", "shade": "rgba(30,55,80,.72)"}}, {"id": "wedding-22", "name_my": "ဘာဂန်ဒီကတ္တီပါ", "layout": "arch", "effect": "glow", "pattern": "lace", "radius": "20px", "vars": {"bg": "#2b0a12", "ink": "#fbeef0", "accent": "#8e2438", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#3d1220", "line": "#5c2133", "muted": "#e8bcc4", "shade": "rgba(30,5,12,.72)"}}, {"id": "wedding-23", "name_my": "မင့်အစိမ်းနု", "layout": "hero", "effect": "balloons", "pattern": "dots", "radius": "30px", "vars": {"bg": "#dcf5e9", "ink": "#0f3d33", "accent": "#0b6b5e", "gold": "#7fb069", "goldLight": "#d8f3dc", "card": "#f2fdf8", "line": "#a7e0c6", "muted": "#335f54", "shade": "rgba(10,70,60,.72)"}}, {"id": "wedding-24", "name_my": "သန္တာရောင်", "layout": "hero", "effect": "confetti", "pattern": "confetti", "radius": "24px", "vars": {"bg": "#ffe5db", "ink": "#4a1f16", "accent": "#b93424", "gold": "#d97b4f", "goldLight": "#ffd0b8", "card": "#fff8f5", "line": "#ffc4ad", "muted": "#774233", "shade": "rgba(100,35,20,.72)"}}, {"id": "wedding-25", "name_my": "ဆင်စွယ်အစိမ်းဖျော့", "layout": "glass", "effect": "fadeup", "pattern": "laurel", "radius": "18px", "vars": {"bg": "#f7f5ec", "ink": "#2f3a2c", "accent": "#4f6349", "gold": "#a9a06b", "goldLight": "#e6e2c3", "card": "#fffff8", "line": "#d6dcc4", "muted": "#54604e", "shade": "rgba(55,70,50,.72)"}}, {"effect": "petals", "id": "wedding-26", "layout": "premium", "name_my": "💎 Premium ပန်းနု", "pattern": "floral", "premium": true, "radius": "24px", "vars": {"accent": "#a64d68", "bg": "#fdf3f4", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f6e3c5", "ink": "#4a2f36", "line": "#f2d7dc", "muted": "#8a6a72", "shade": "rgba(90,40,55,.72)"}}, {"effect": "sparkles", "id": "wedding-27", "layout": "premium", "name_my": "💎 Premium နက်ပြာရွှေ", "pattern": "rings", "premium": true, "radius": "24px", "vars": {"accent": "#c9a227", "bg": "#0e1a33", "card": "#16263f", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#eef1f8", "line": "#2a3d5c", "muted": "#a7b4cc", "shade": "rgba(5,12,28,.78)"}}, {"effect": "leaves", "id": "wedding-28", "layout": "premium", "name_my": "💎 Premium စိမ်းဖျော့", "pattern": "floral", "premium": true, "radius": "24px", "vars": {"accent": "#5c7a5e", "bg": "#f4f6ee", "card": "#fffef8", "gold": "#b08d3e", "goldLight": "#e8dcbb", "ink": "#33402f", "line": "#dde3cf", "muted": "#71806a", "shade": "rgba(40,60,40,.72)"}}], "birthday": [{"id": "birthday-01", "name_my": "pastel လိမ္မော်", "layout": "hero", "effect": "balloons", "pattern": "dots", "radius": "24px", "vars": {"bg": "#fff9f0", "ink": "#54453a", "accent": "#c2542f", "gold": "#e9a13b", "goldLight": "#ffe3ae", "card": "#ffffff", "line": "#f6e3cd", "muted": "#97795f", "shade": "rgba(120,60,30,.62)"}}, {"id": "birthday-02", "name_my": "ပန်းရောင် သကြားလုံး", "layout": "arch", "effect": "confetti", "pattern": "confetti", "radius": "28px", "vars": {"bg": "#fff5f8", "ink": "#5a3340", "accent": "#c2185b", "gold": "#e88bb0", "goldLight": "#ffd6e7", "card": "#ffffff", "line": "#f9dbe6", "muted": "#8f5f71", "shade": "rgba(120,30,70,.62)"}}, {"id": "birthday-03", "name_my": "မိုးပြာရောင်", "layout": "split", "effect": "balloons", "pattern": "stars", "radius": "20px", "vars": {"bg": "#f0f7ff", "ink": "#2e4256", "accent": "#1565c0", "gold": "#42a5f5", "goldLight": "#bbdefb", "card": "#ffffff", "line": "#d6e9f8", "muted": "#5f768c", "shade": "rgba(20,60,110,.62)"}}, {"id": "birthday-04", "name_my": "အစိမ်းနုရောင်", "layout": "minimal", "effect": "fadeup", "pattern": "none", "radius": "16px", "vars": {"bg": "#f0faf4", "ink": "#2f4a3e", "accent": "#00796b", "gold": "#3da58d", "goldLight": "#c8ecd9", "card": "#ffffff", "line": "#d3ecdd", "muted": "#5f7f6e", "shade": "rgba(20,90,70,.62)"}}, {"id": "birthday-05", "name_my": "ခရမ်းနုရောင်", "layout": "glass", "effect": "sparkles", "pattern": "stars", "radius": "32px", "vars": {"bg": "#f6f1ff", "ink": "#44365e", "accent": "#7b1fa2", "gold": "#ba8be0", "goldLight": "#e6d4f7", "card": "#ffffff", "line": "#e3d6f5", "muted": "#75638f", "shade": "rgba(80,40,130,.62)"}}, {"id": "birthday-06", "name_my": "နေရောင်ဝါ", "layout": "hero", "effect": "shimmer", "pattern": "dots", "radius": "24px", "vars": {"bg": "#fffbe6", "ink": "#5a4a1f", "accent": "#9c5a00", "gold": "#e6a817", "goldLight": "#ffeeb0", "card": "#ffffff", "line": "#f7e7b8", "muted": "#85713f", "shade": "rgba(130,90,10,.62)"}}, {"id": "birthday-07", "name_my": "သန္တာရောင်", "layout": "split", "effect": "slide", "pattern": "diagonal", "radius": "20px", "vars": {"bg": "#fff3f0", "ink": "#5c3630", "accent": "#bf360c", "gold": "#ff8a75", "goldLight": "#ffd0c2", "card": "#ffffff", "line": "#fadbd2", "muted": "#8f665c", "shade": "rgba(150,50,30,.62)"}}, {"id": "birthday-08", "name_my": "စိမ်းပြာ ပွဲတော်", "layout": "frame", "effect": "confetti", "pattern": "stripes", "radius": "12px", "vars": {"bg": "#eefaf9", "ink": "#23484a", "accent": "#00695c", "gold": "#26a69a", "goldLight": "#b2dfdb", "card": "#ffffff", "line": "#cdeae7", "muted": "#557a7b", "shade": "rgba(0,90,85,.62)"}}, {"id": "birthday-09", "name_my": "သက်တံရောင်", "layout": "arch", "effect": "gradient", "pattern": "confetti", "radius": "28px", "vars": {"bg": "#fff7fb", "ink": "#4a2f45", "accent": "#ad1457", "gold": "#f57c00", "goldLight": "#ffe0b2", "card": "#ffffff", "line": "#f3d9e8", "muted": "#7d5f76", "shade": "rgba(120,40,100,.62)"}}, {"id": "birthday-10", "name_my": "နက်ပြာ ရွှေရောင်", "layout": "glass", "effect": "glow", "pattern": "stars", "radius": "24px", "vars": {"bg": "#101a33", "ink": "#f5ecd7", "accent": "#8a5a00", "gold": "#e9c46a", "goldLight": "#f7e3ae", "card": "#1a2748", "line": "#2e3d66", "muted": "#b8c0d8", "shade": "rgba(5,10,25,.62)"}}, {"id": "birthday-11", "name_my": "သမုဒ္ဒရာ လှိုင်း", "layout": "hero", "effect": "slide", "pattern": "waves", "radius": "24px", "vars": {"bg": "#e6f4fb", "ink": "#123a52", "accent": "#0277bd", "gold": "#29b6f6", "goldLight": "#b3e5fc", "card": "#ffffff", "line": "#c7e6f5", "muted": "#4a6b80", "shade": "rgba(6,60,90,.62)"}}, {"id": "birthday-12", "name_my": "တောအုပ် စိမ်း", "layout": "split", "effect": "leaves", "pattern": "floral", "radius": "20px", "vars": {"bg": "#eef7ea", "ink": "#1e3d24", "accent": "#2e7d32", "gold": "#66bb6a", "goldLight": "#c8e6c9", "card": "#ffffff", "line": "#d3e8cd", "muted": "#52705a", "shade": "rgba(20,70,35,.62)"}}, {"id": "birthday-13", "name_my": "အာကာသ", "layout": "frame", "effect": "stars", "pattern": "stars", "radius": "16px", "vars": {"bg": "#0d1026", "ink": "#eef0ff", "accent": "#7c4dff", "gold": "#8e9bff", "goldLight": "#d6daff", "card": "#1a1e3f", "line": "#343a6b", "muted": "#b9bde0", "shade": "rgba(5,5,20,.62)"}}, {"id": "birthday-14", "name_my": "အတိတ်ပုံစံ", "layout": "frame", "effect": "kenburns", "pattern": "diagonal", "radius": "12px", "vars": {"bg": "#fdf3e3", "ink": "#4a2c14", "accent": "#b34700", "gold": "#e07a3f", "goldLight": "#f8d7b0", "card": "#fffaf2", "line": "#efd9bd", "muted": "#7d5c3d", "shade": "rgba(90,45,10,.62)"}}, {"id": "birthday-15", "name_my": "သကြားလုံး ပွဲတော်", "layout": "arch", "effect": "balloons", "pattern": "dots", "radius": "32px", "vars": {"bg": "#fff0f6", "ink": "#5c1f3d", "accent": "#d81b60", "gold": "#f48fb1", "goldLight": "#ffd1e3", "card": "#ffffff", "line": "#f8d3e2", "muted": "#8a546e", "shade": "rgba(140,20,80,.62)"}}, {"id": "birthday-16", "name_my": "သံပုရာ ပူစီနံ", "layout": "minimal", "effect": "leaves", "pattern": "stripes", "radius": "16px", "vars": {"bg": "#f4fbe8", "ink": "#2f4420", "accent": "#558b2f", "gold": "#c0ca33", "goldLight": "#eef3b8", "card": "#ffffff", "line": "#ddeac3", "muted": "#617550", "shade": "rgba(70,100,20,.62)"}}, {"id": "birthday-17", "name_my": "ဘယ်ရီသီး", "layout": "split", "effect": "petals", "pattern": "dots", "radius": "24px", "vars": {"bg": "#f9eef7", "ink": "#47193d", "accent": "#8e24aa", "gold": "#ba68c8", "goldLight": "#e1bee7", "card": "#ffffff", "line": "#ecd2e8", "muted": "#75506e", "shade": "rgba(100,20,90,.62)"}}, {"id": "birthday-18", "name_my": "မက်မွန်သီး", "layout": "arch", "effect": "petals", "pattern": "lace", "radius": "28px", "vars": {"bg": "#fff4ec", "ink": "#59331f", "accent": "#c7512c", "gold": "#ffab91", "goldLight": "#ffdfd1", "card": "#ffffff", "line": "#f7dcc9", "muted": "#8a6650", "shade": "rgba(140,70,30,.62)"}}, {"id": "birthday-19", "name_my": "ရေစိမ်းပြာ", "layout": "glass", "effect": "gradient", "pattern": "waves", "radius": "28px", "vars": {"bg": "#e8fafc", "ink": "#17454d", "accent": "#00838f", "gold": "#26c6da", "goldLight": "#b2ebf2", "card": "#ffffff", "line": "#c6ecef", "muted": "#4f7379", "shade": "rgba(0,90,100,.62)"}}, {"id": "birthday-20", "name_my": "ခရမ်းနု အိပ်မက်", "layout": "hero", "effect": "sparkles", "pattern": "floral", "radius": "32px", "vars": {"bg": "#f5efff", "ink": "#3d2b5c", "accent": "#6a3fb5", "gold": "#b39ddb", "goldLight": "#e2d4f7", "card": "#ffffff", "line": "#e0d2f5", "muted": "#6f5d8f", "shade": "rgba(80,50,140,.62)"}}, {"id": "birthday-21", "name_my": "ချောကလက်", "layout": "minimal", "effect": "glow", "pattern": "rings", "radius": "16px", "vars": {"bg": "#f7efe8", "ink": "#3e2723", "accent": "#6d3b1f", "gold": "#a9714b", "goldLight": "#e6cbb3", "card": "#fffaf5", "line": "#e8d5c3", "muted": "#755a4d", "shade": "rgba(60,35,20,.62)"}}, {"id": "birthday-22", "name_my": "စတော်ဘယ်ရီ နို့", "layout": "split", "effect": "confetti", "pattern": "lace", "radius": "24px", "vars": {"bg": "#fff5f7", "ink": "#5a2436", "accent": "#c21847", "gold": "#f48aa5", "goldLight": "#ffd6e0", "card": "#ffffff", "line": "#f6d6de", "muted": "#8a5a68", "shade": "rgba(140,30,60,.62)"}}, {"id": "birthday-23", "name_my": "နေသာ ကမ်းခြေ", "layout": "hero", "effect": "kenburns", "pattern": "stripes", "radius": "20px", "vars": {"bg": "#fff8e1", "ink": "#544012", "accent": "#b26a00", "gold": "#ffb300", "goldLight": "#ffe082", "card": "#ffffff", "line": "#f2e2b3", "muted": "#7d6a3a", "shade": "rgba(130,90,0,.62)"}}, {"id": "birthday-24", "name_my": "ဂလက်ဆီ ကြယ်များ", "layout": "glass", "effect": "stars", "pattern": "stars", "radius": "24px", "vars": {"bg": "#120826", "ink": "#f2eaff", "accent": "#7e57c2", "gold": "#b39ddb", "goldLight": "#e6dcff", "card": "#221040", "line": "#3d2566", "muted": "#c3b3e0", "shade": "rgba(10,0,30,.62)"}}, {"id": "birthday-25", "name_my": "မြစိမ်း ပွဲတော်", "layout": "frame", "effect": "sparkles", "pattern": "laurel", "radius": "12px", "vars": {"bg": "#e9f7f0", "ink": "#123d2c", "accent": "#00695c", "gold": "#2ebf8f", "goldLight": "#b9ecd6", "card": "#ffffff", "line": "#cdeadd", "muted": "#4a7260", "shade": "rgba(0,80,60,.62)"}}], "party": [{"effect": "stars", "id": "party-01", "layout": "hero", "name_my": "navy ရွှေ", "pattern": "stars", "radius": "16px", "vars": {"accent": "#8a6d14", "bg": "#0d1b33", "card": "#16263f", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#e8ecf5", "line": "#2a3d5c", "muted": "#a7b4cc", "shade": "rgba(5,12,28,.78)"}}, {"effect": "sparkles", "id": "party-02", "layout": "frame", "name_my": "အနက်ရောင် ရွှေပွဲတော်", "pattern": "none", "radius": "4px", "vars": {"accent": "#96700f", "bg": "#0b0b0d", "card": "#17171c", "gold": "#d4af37", "goldLight": "#f6e27a", "ink": "#f7eed3", "line": "#3a3528", "muted": "#c2b9a4", "shade": "rgba(0,0,0,.82)"}}, {"effect": "glow", "id": "party-03", "layout": "glass", "name_my": "ခရမ်း နီယွန်", "pattern": "dots", "radius": "24px", "vars": {"accent": "#7c3aed", "bg": "#1a0b2e", "card": "#221040", "gold": "#c084fc", "goldLight": "#e9d5ff", "ink": "#f3eaff", "line": "#4c2a85", "muted": "#cdbcf5", "shade": "rgba(20,5,45,.78)"}}, {"effect": "confetti", "id": "party-04", "layout": "split", "name_my": "စိမ်းပြာ အပူပိုင်း", "pattern": "waves", "radius": "20px", "vars": {"accent": "#0f766e", "bg": "#e6f7f4", "card": "#ffffff", "gold": "#d97706", "goldLight": "#fcd34d", "ink": "#0b3b3a", "line": "#bfe6df", "muted": "#406b67", "shade": "rgba(4,47,46,.72)"}}, {"effect": "shimmer", "id": "party-05", "layout": "arch", "name_my": "ဝိုင်နီရောင်", "pattern": "diagonal", "radius": "28px", "vars": {"accent": "#c22a4d", "bg": "#330d18", "card": "#3d1220", "gold": "#d4a017", "goldLight": "#f3d98b", "ink": "#fbe9ec", "line": "#6b2a3d", "muted": "#e0b7c1", "shade": "rgba(35,5,14,.8)"}}, {"effect": "gradient", "id": "party-06", "layout": "hero", "name_my": "မြကျောက်စိမ်း", "pattern": "grid", "radius": "18px", "vars": {"accent": "#047857", "bg": "#06231c", "card": "#0a2a22", "gold": "#c9a227", "goldLight": "#a7f3d0", "ink": "#e6f5ef", "line": "#1f5245", "muted": "#a9cbbf", "shade": "rgba(3,25,20,.8)"}}, {"effect": "kenburns", "id": "party-07", "layout": "split", "name_my": "နေဝင်လိမ္မော်", "pattern": "waves", "radius": "22px", "vars": {"accent": "#c2410c", "bg": "#2a120b", "card": "#34180f", "gold": "#f59e0b", "goldLight": "#fde68a", "ink": "#fff1e6", "line": "#63331f", "muted": "#e7c3ae", "shade": "rgba(40,14,5,.78)"}}, {"effect": "glow", "id": "party-08", "layout": "glass", "name_my": "ပန်းရောင် နီယွန်", "pattern": "stars", "radius": "26px", "vars": {"accent": "#db2777", "bg": "#250a1c", "card": "#3a122c", "gold": "#f472b6", "goldLight": "#fbcfe8", "ink": "#ffeaf5", "line": "#62254b", "muted": "#ecbcd4", "shade": "rgba(35,6,26,.8)"}}, {"effect": "fadeup", "id": "party-09", "layout": "frame", "name_my": "တော်ဝင်အပြာ", "pattern": "grid", "radius": "12px", "vars": {"accent": "#1d4ed8", "bg": "#eaf0ff", "card": "#ffffff", "gold": "#b8860b", "goldLight": "#f3d98b", "ink": "#162a6b", "line": "#c3d2f5", "muted": "#46598c", "shade": "rgba(18,38,102,.72)"}}, {"effect": "balloons", "id": "party-10", "layout": "minimal", "name_my": "အဖြူ ရိုးရှင်း", "pattern": "dots", "radius": "14px", "vars": {"accent": "#6d28d9", "bg": "#ffffff", "card": "#f7f7fa", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#1f2430", "line": "#e2e2ea", "muted": "#5b6272", "shade": "rgba(31,36,48,.62)"}}, {"effect": "sparkles", "id": "party-11", "layout": "split", "name_my": "ဒစ်စကို မီးရောင်စုံ", "pattern": "confetti", "radius": "20px", "vars": {"accent": "#06b6d4", "bg": "#1f0518", "card": "#2e0a33", "gold": "#f0abfc", "goldLight": "#f5d0fe", "ink": "#fdf4ff", "line": "#5b2a6e", "muted": "#dcb8ec", "shade": "rgba(18,4,31,.8)"}}, {"effect": "slide", "id": "party-12", "layout": "frame", "name_my": "ရက်ထရို ရှေးဟောင်းစတိုင်", "pattern": "stripes", "radius": "6px", "vars": {"accent": "#c2410c", "bg": "#fdf3e3", "card": "#fffaf0", "gold": "#b45309", "goldLight": "#fcd34d", "ink": "#4a2c14", "line": "#ecd9b8", "muted": "#7a5a3a", "shade": "rgba(74,44,20,.65)"}}, {"effect": "fadeup", "id": "party-13", "layout": "arch", "name_my": "ကမ်းခြေ လေညင်း", "pattern": "waves", "radius": "24px", "vars": {"accent": "#0891b2", "bg": "#e0f7fa", "card": "#ffffff", "gold": "#b45309", "goldLight": "#fde68a", "ink": "#064e5a", "line": "#a5e3ec", "muted": "#3d6b74", "shade": "rgba(6,78,90,.65)"}}, {"effect": "petals", "id": "party-14", "layout": "hero", "name_my": "ဥယျာဉ် ပန်းခင်း", "pattern": "floral", "radius": "18px", "vars": {"accent": "#4d7c0f", "bg": "#f2f8ec", "card": "#ffffff", "gold": "#a16207", "goldLight": "#fde68a", "ink": "#24401c", "line": "#d3e4c3", "muted": "#55704a", "shade": "rgba(36,64,28,.65)"}}, {"effect": "shimmer", "id": "party-15", "layout": "arch", "name_my": "မျက်နှာဖုံး လျှို့ဝှက်ပွဲ", "pattern": "lace", "radius": "28px", "vars": {"accent": "#9d174d", "bg": "#14060d", "card": "#22101a", "gold": "#d4af37", "goldLight": "#f6e27a", "ink": "#f9e8ee", "line": "#4a2436", "muted": "#d9b3c2", "shade": "rgba(10,2,6,.85)"}}, {"effect": "stars", "id": "party-16", "layout": "glass", "name_my": "နဂါးငွေ့တန်း ကြယ်စုံ", "pattern": "stars", "radius": "22px", "vars": {"accent": "#6366f1", "bg": "#050816", "card": "#0d1230", "gold": "#a5b4fc", "goldLight": "#e0e7ff", "ink": "#eef0ff", "line": "#2a3170", "muted": "#b3baf0", "shade": "rgba(3,5,20,.82)"}}, {"effect": "glow", "id": "party-17", "layout": "minimal", "name_my": "နီယွန် အစိမ်း", "pattern": "grid", "radius": "10px", "vars": {"accent": "#22c55e", "bg": "#03140a", "card": "#0a2e1c", "gold": "#4ade80", "goldLight": "#bbf7d0", "ink": "#eafff2", "line": "#14532d", "muted": "#a7d8bb", "shade": "rgba(2,20,10,.82)"}}, {"effect": "gradient", "id": "party-18", "layout": "hero", "name_my": "နေဝင်ချိန် ခေါင်မိုး", "pattern": "diagonal", "radius": "16px", "vars": {"accent": "#ea580c", "bg": "#2b0f1e", "card": "#3a1626", "gold": "#fb923c", "goldLight": "#fed7aa", "ink": "#fff3e8", "line": "#6b3049", "muted": "#e8bfae", "shade": "rgba(43,15,30,.78)"}}, {"effect": "kenburns", "id": "party-19", "layout": "split", "name_my": "ဂျက်ဇ် ည", "pattern": "diagonal", "radius": "8px", "vars": {"accent": "#b45309", "bg": "#1a140d", "card": "#26201a", "gold": "#d4a017", "goldLight": "#f3d98b", "ink": "#f5ecd7", "line": "#453b2c", "muted": "#cbbfa3", "shade": "rgba(10,8,6,.85)"}}, {"effect": "leaves", "id": "party-20", "layout": "glass", "name_my": "အပူပိုင်း ညအလှ", "pattern": "floral", "radius": "26px", "vars": {"accent": "#14b8a6", "bg": "#04201f", "card": "#07302c", "gold": "#f59e0b", "goldLight": "#fde68a", "ink": "#e6fff8", "line": "#155e52", "muted": "#a3d9cc", "shade": "rgba(2,32,31,.8)"}}, {"effect": "shimmer", "id": "party-21", "layout": "minimal", "name_my": "ငွေရောင် တောက်ပမှု", "pattern": "rings", "radius": "14px", "vars": {"accent": "#64748b", "bg": "#f1f5f9", "card": "#ffffff", "gold": "#94a3b8", "goldLight": "#e2e8f0", "ink": "#1e293b", "line": "#cbd5e1", "muted": "#52627a", "shade": "rgba(30,41,59,.6)"}}, {"effect": "glow", "id": "party-22", "layout": "hero", "name_my": "ပတ္တမြား အနီ", "pattern": "laurel", "radius": "12px", "vars": {"accent": "#e11d48", "bg": "#2b0510", "card": "#3d0a18", "gold": "#e8b64c", "goldLight": "#fde9c8", "ink": "#ffeef2", "line": "#6d1f33", "muted": "#e5b3bf", "shade": "rgba(30,3,10,.82)"}}, {"effect": "slide", "id": "party-23", "layout": "arch", "name_my": "နီလာ အပြာ", "pattern": "laurel", "radius": "20px", "vars": {"accent": "#2563eb", "bg": "#04122e", "card": "#0a1f4d", "gold": "#d4af37", "goldLight": "#f6e27a", "ink": "#eaf1ff", "line": "#1e3a7a", "muted": "#aec6f2", "shade": "rgba(3,10,32,.82)"}}, {"effect": "balloons", "id": "party-24", "layout": "split", "name_my": "ကာနီဗယ် ပွဲတော်", "pattern": "confetti", "radius": "24px", "vars": {"accent": "#db2777", "bg": "#fff7e6", "card": "#ffffff", "gold": "#d97706", "goldLight": "#fcd34d", "ink": "#571c3d", "line": "#f3d9c8", "muted": "#7a5566", "shade": "rgba(87,28,61,.65)"}}, {"effect": "stars", "id": "party-25", "layout": "minimal", "name_my": "လရောင် ညဉ့်", "pattern": "dots", "radius": "16px", "vars": {"accent": "#818cf8", "bg": "#0b1226", "card": "#141d38", "gold": "#c7d2fe", "goldLight": "#e0e7ff", "ink": "#eef2ff", "line": "#2c3a63", "muted": "#b6c2e2", "shade": "rgba(6,10,26,.8)"}}], "graduation": [{"effect": "confetti", "id": "graduation-01", "layout": "hero", "name_my": "အစိမ်းရွှေ", "pattern": "diagonal", "radius": "18px", "vars": {"accent": "#1e5c3f", "bg": "#f4f8f4", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#2e4034", "line": "#d8e6d8", "muted": "#6d8574", "shade": "rgba(10,45,28,.72)"}}, {"effect": "sparkles", "id": "graduation-02", "layout": "split", "name_my": "ပညာရေးအပြာနက်", "pattern": "laurel", "radius": "14px", "vars": {"accent": "#17365d", "bg": "#eef2f8", "card": "#ffffff", "gold": "#c5a253", "goldLight": "#eed9a4", "ink": "#1d2b45", "line": "#cfdaea", "muted": "#5d6f88", "shade": "rgba(10,28,54,.74)"}}, {"effect": "shimmer", "id": "graduation-03", "layout": "arch", "name_my": "နီညိုရွှေ", "pattern": "dots", "radius": "28px", "vars": {"accent": "#6e1423", "bg": "#faf2f1", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f0d48a", "ink": "#44252a", "line": "#e8d2d0", "muted": "#85646a", "shade": "rgba(62,10,20,.74)"}}, {"effect": "stars", "id": "graduation-04", "layout": "glass", "name_my": "တော်ဝင်ခရမ်း", "pattern": "none", "radius": "22px", "vars": {"accent": "#4b2a7a", "bg": "#f4f0fa", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#ecd28f", "ink": "#33244d", "line": "#ddd2ef", "muted": "#72638c", "shade": "rgba(38,18,72,.74)"}}, {"effect": "glow", "id": "graduation-05", "layout": "minimal", "name_my": "အနက်ရွှေ", "pattern": "none", "radius": "10px", "vars": {"accent": "#1c1a17", "bg": "#f5f3ee", "card": "#ffffff", "gold": "#b8912f", "goldLight": "#ecd28f", "ink": "#211f1c", "line": "#ded8cb", "muted": "#71695c", "shade": "rgba(12,11,9,.78)"}}, {"effect": "confetti", "id": "graduation-06", "layout": "frame", "name_my": "ကောင်းကင်ပြာ", "pattern": "stripes", "radius": "16px", "vars": {"accent": "#1d5f86", "bg": "#edf6fc", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#1e3a4d", "line": "#c8e0ef", "muted": "#5e7d90", "shade": "rgba(12,52,78,.72)"}}, {"effect": "sparkles", "id": "graduation-07", "layout": "hero", "name_my": "ကြက်သွေးနီ", "pattern": "grid", "radius": "18px", "vars": {"accent": "#8f1d2c", "bg": "#fdf1f1", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f0d48a", "ink": "#471f24", "line": "#efcfd2", "muted": "#8a6469", "shade": "rgba(82,12,22,.74)"}}, {"effect": "gradient", "id": "graduation-08", "layout": "split", "name_my": "စိမ်းပြာရွှေ", "pattern": "diagonal", "radius": "20px", "vars": {"accent": "#0f5f5c", "bg": "#edf7f5", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#1f3d3a", "line": "#c9e3de", "muted": "#5d7f7a", "shade": "rgba(8,54,51,.74)"}}, {"effect": "fadeup", "id": "graduation-09", "layout": "arch", "name_my": "ရှေးဟောင်းခရင်မ်", "pattern": "laurel", "radius": "26px", "vars": {"accent": "#6b4a2b", "bg": "#faf5ea", "card": "#fffdf7", "gold": "#b8912f", "goldLight": "#ecd9a8", "ink": "#453423", "line": "#e6d9bf", "muted": "#857159", "shade": "rgba(66,44,24,.74)"}}, {"effect": "kenburns", "id": "graduation-10", "layout": "glass", "name_my": "ခဲမည်းရွှေ", "pattern": "dots", "radius": "18px", "vars": {"accent": "#333333", "bg": "#f1f1f0", "card": "#ffffff", "gold": "#c9a227", "goldLight": "#f3d98b", "ink": "#2b2b2b", "line": "#d9d9d6", "muted": "#6f6f6c", "shade": "rgba(24,24,24,.78)"}}, {"effect": "shimmer", "id": "graduation-11", "layout": "frame", "name_my": "အောက်စဖို့ဒ်", "pattern": "laurel", "radius": "12px", "vars": {"accent": "#1b2f52", "bg": "#eef1f6", "card": "#ffffff", "gold": "#7a5c14", "goldLight": "#e8d193", "ink": "#16233a", "line": "#cbd6e6", "muted": "#475a74", "shade": "rgba(13,26,48,.76)"}}, {"effect": "leaves", "id": "graduation-12", "layout": "arch", "name_my": "အိုင်ဗီအစိမ်း", "pattern": "floral", "radius": "30px", "vars": {"accent": "#24512e", "bg": "#eef5ec", "card": "#ffffff", "gold": "#755a12", "goldLight": "#e9d391", "ink": "#1d3320", "line": "#cfe0cb", "muted": "#47624c", "shade": "rgba(16,48,24,.74)"}}, {"effect": "gradient", "id": "graduation-13", "layout": "hero", "name_my": "နေထွက်ချိန်", "pattern": "waves", "radius": "24px", "vars": {"accent": "#9a3d0f", "bg": "#fff4e6", "card": "#fffdf8", "gold": "#8a5a08", "goldLight": "#f6d48a", "ink": "#4a2a12", "line": "#f0d9b8", "muted": "#7a5535", "shade": "rgba(88,38,8,.72)"}}, {"effect": "slide", "id": "graduation-14", "layout": "split", "name_my": "သမုဒ္ဒရာ ပညာရှင်", "pattern": "rings", "radius": "18px", "vars": {"accent": "#0f4d6b", "bg": "#e8f3f8", "card": "#ffffff", "gold": "#6f5a10", "goldLight": "#e8d69a", "ink": "#12303f", "line": "#bfd9e6", "muted": "#426273", "shade": "rgba(7,48,68,.74)"}}, {"effect": "stars", "id": "graduation-15", "layout": "glass", "name_my": "တော်ဝင် ရေတပ်ပြာ ငွေရောင်", "pattern": "dots", "radius": "20px", "vars": {"accent": "#1e3465", "bg": "#e9edf5", "card": "#ffffff", "gold": "#5b6575", "goldLight": "#d7dee9", "ink": "#141f36", "line": "#c6d0e2", "muted": "#4c5a72", "shade": "rgba(12,24,52,.78)"}}, {"effect": "leaves", "id": "graduation-16", "layout": "minimal", "name_my": "သစ်တော အစိမ်းနက်", "pattern": "laurel", "radius": "8px", "vars": {"accent": "#173d28", "bg": "#edf3ed", "card": "#fcfefc", "gold": "#6e5510", "goldLight": "#e3cf8d", "ink": "#1a2e1e", "line": "#c9dbc9", "muted": "#445e49", "shade": "rgba(10,38,20,.76)"}}, {"effect": "confetti", "id": "graduation-17", "layout": "frame", "name_my": "ပယင်း", "pattern": "diagonal", "radius": "16px", "vars": {"accent": "#7c4a06", "bg": "#fdf3df", "card": "#fffdf6", "gold": "#7a5205", "goldLight": "#f2d38b", "ink": "#402a08", "line": "#ecd9ac", "muted": "#705631", "shade": "rgba(74,44,4,.74)"}}, {"effect": "petals", "id": "graduation-18", "layout": "arch", "name_my": "ဇီးခရမ်း", "pattern": "lace", "radius": "32px", "vars": {"accent": "#5e2450", "bg": "#f7edf4", "card": "#ffffff", "gold": "#755a12", "goldLight": "#ecd49a", "ink": "#3a1e33", "line": "#e3cadd", "muted": "#6b4a62", "shade": "rgba(56,18,48,.74)"}}, {"effect": "fadeup", "id": "graduation-19", "layout": "split", "name_my": "စိမ်းပြာ ခေတ်မီ", "pattern": "grid", "radius": "14px", "vars": {"accent": "#0b5a52", "bg": "#e6f5f3", "card": "#ffffff", "gold": "#6d5810", "goldLight": "#e6d48f", "ink": "#10332f", "line": "#bfe0da", "muted": "#3f655f", "shade": "rgba(6,52,48,.74)"}}, {"effect": "shimmer", "id": "graduation-20", "layout": "minimal", "name_my": "ရိုးရာ အဖြူရောင်", "pattern": "none", "radius": "6px", "vars": {"accent": "#2b3a55", "bg": "#fbfbf9", "card": "#ffffff", "gold": "#7a5f14", "goldLight": "#ead9a3", "ink": "#222222", "line": "#e2e2dc", "muted": "#5a5a55", "shade": "rgba(30,30,30,.72)"}}, {"effect": "petals", "id": "graduation-21", "layout": "hero", "name_my": "နီညို ခရင်မ်", "pattern": "floral", "radius": "26px", "vars": {"accent": "#6d1f2e", "bg": "#faf0e8", "card": "#fffaf2", "gold": "#7a5a10", "goldLight": "#eed49a", "ink": "#3d1a20", "line": "#e8cfc4", "muted": "#73505a", "shade": "rgba(66,16,26,.74)"}}, {"effect": "slide", "id": "graduation-22", "layout": "glass", "name_my": "ကျောက်လွှာ ခဲပြာ", "pattern": "diagonal", "radius": "18px", "vars": {"accent": "#3d4c5e", "bg": "#eceff2", "card": "#ffffff", "gold": "#6b5a18", "goldLight": "#e0d29a", "ink": "#232c36", "line": "#cbd3dc", "muted": "#4f5d6c", "shade": "rgba(28,38,50,.76)"}}, {"effect": "glow", "id": "graduation-23", "layout": "frame", "name_my": "ရွှေလော်ရယ် အနက်", "pattern": "laurel", "radius": "20px", "vars": {"accent": "#e3c878", "bg": "#17150f", "card": "#221f16", "gold": "#d9b95c", "goldLight": "#f3e2a8", "ink": "#f5edd8", "line": "#4a4230", "muted": "#cbbfa3", "shade": "rgba(10,9,6,.80)"}}, {"effect": "balloons", "id": "graduation-24", "layout": "hero", "name_my": "ကောင်းကင် စိမ်းနု", "pattern": "confetti", "radius": "28px", "vars": {"accent": "#0f5f6e", "bg": "#e8f7f2", "card": "#ffffff", "gold": "#6f5a10", "goldLight": "#e9d894", "ink": "#173a36", "line": "#bfe3d8", "muted": "#41665e", "shade": "rgba(10,64,70,.72)"}}, {"effect": "sparkles", "id": "graduation-25", "layout": "split", "name_my": "မီးသွေး နှင်းဆီ", "pattern": "stripes", "radius": "16px", "vars": {"accent": "#5c2e3e", "bg": "#f6eff1", "card": "#ffffff", "gold": "#7a5c14", "goldLight": "#ecd6a0", "ink": "#2b2326", "line": "#e0ccd2", "muted": "#66525a", "shade": "rgba(42,28,34,.78)"}}], "donation": [{"id": "donation-01", "name_my": "ရွှေနီကြာ", "layout": "arch", "effect": "petals", "pattern": "floral", "radius": "28px", "vars": {"bg": "#fdf6e9", "ink": "#4a2c14", "accent": "#8c2f2f", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#fffdf6", "line": "#ecd9ae", "muted": "#7a5c3a", "shade": "rgba(90,40,15,.72)"}}, {"id": "donation-02", "name_my": "ကြာပန်းဖြူ", "layout": "hero", "effect": "fadeup", "pattern": "floral", "radius": "24px", "vars": {"bg": "#fffaf2", "ink": "#43302a", "accent": "#a3542e", "gold": "#c19a3d", "goldLight": "#f0dcb0", "card": "#ffffff", "line": "#f0ddc8", "muted": "#8a6a58", "shade": "rgba(90,50,25,.72)"}}, {"id": "donation-03", "name_my": "နီညိုရွှေ", "layout": "frame", "effect": "glow", "pattern": "lace", "radius": "16px", "vars": {"bg": "#3a1414", "ink": "#f7e8d8", "accent": "#d9a441", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#4d1d1d", "line": "#6e3333", "muted": "#d8bfa5", "shade": "rgba(40,8,8,.80)"}}, {"id": "donation-04", "name_my": "ဆင်စွယ်ရွှေ", "layout": "minimal", "effect": "shimmer", "pattern": "dots", "radius": "18px", "vars": {"bg": "#faf3e3", "ink": "#3d2f16", "accent": "#8a6d1b", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#fffdf7", "line": "#e8d9b0", "muted": "#6b5d3f", "shade": "rgba(70,52,12,.72)"}}, {"id": "donation-05", "name_my": "မြစိမ်းကြာ", "layout": "split", "effect": "leaves", "pattern": "laurel", "radius": "22px", "vars": {"bg": "#eff5ec", "ink": "#1f3826", "accent": "#2e5c3a", "gold": "#b08d3e", "goldLight": "#e8dcbb", "card": "#fdfef8", "line": "#cfdec6", "muted": "#4f6f58", "shade": "rgba(20,55,30,.72)"}}, {"id": "donation-06", "name_my": "ပန်းနုရွှေ", "layout": "glass", "effect": "petals", "pattern": "floral", "radius": "26px", "vars": {"bg": "#fdf1f0", "ink": "#4a2a30", "accent": "#9c4453", "gold": "#c9a227", "goldLight": "#f6e3c5", "card": "#ffffff", "line": "#f2d2d2", "muted": "#8a6268", "shade": "rgba(95,35,45,.72)"}}, {"id": "donation-07", "name_my": "သစ်ခွခရမ်း", "layout": "arch", "effect": "sparkles", "pattern": "dots", "radius": "28px", "vars": {"bg": "#f6f0fa", "ink": "#38284a", "accent": "#6d4c8a", "gold": "#b08d3e", "goldLight": "#e9dcbb", "card": "#fffdfd", "line": "#e0d2ee", "muted": "#6a5a80", "shade": "rgba(60,40,90,.72)"}}, {"id": "donation-08", "name_my": "နေရောင်ဝါ", "layout": "hero", "effect": "glow", "pattern": "diagonal", "radius": "20px", "vars": {"bg": "#fff6dd", "ink": "#4a3510", "accent": "#a86a12", "gold": "#d9a441", "goldLight": "#f7e3a8", "card": "#fffdf4", "line": "#f0dca4", "muted": "#7a5f2e", "shade": "rgba(95,60,8,.72)"}}, {"id": "donation-09", "name_my": "အညိုရွှေရိုးရာ", "layout": "frame", "effect": "slide", "pattern": "lace", "radius": "14px", "vars": {"bg": "#f7ecd9", "ink": "#3f2a16", "accent": "#7a4a1e", "gold": "#b07d2b", "goldLight": "#e8c98a", "card": "#fffaf0", "line": "#e3cfa6", "muted": "#7a6248", "shade": "rgba(70,45,18,.72)"}}, {"id": "donation-10", "name_my": "နက်ပြာရွှေရိုးရာ", "layout": "glass", "effect": "shimmer", "pattern": "rings", "radius": "22px", "vars": {"bg": "#101d38", "ink": "#eef1f8", "accent": "#d9b95c", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#182a4d", "line": "#2c4470", "muted": "#a7b4cc", "shade": "rgba(5,12,28,.80)"}}], "housewarming": [{"id": "housewarming-01", "name_my": "နွေးထွေးအိမ်", "layout": "hero", "effect": "fadeup", "pattern": "dots", "radius": "24px", "vars": {"bg": "#fdf3e7", "ink": "#453122", "accent": "#b05c2a", "gold": "#c9973d", "goldLight": "#f2dcb4", "card": "#fffdf8", "line": "#f0dbc2", "muted": "#8a6a50", "shade": "rgba(95,55,25,.72)"}}, {"id": "housewarming-02", "name_my": "စိမ်းလန်းအိမ်", "layout": "split", "effect": "leaves", "pattern": "laurel", "radius": "20px", "vars": {"bg": "#eff6ee", "ink": "#22381f", "accent": "#3c6b35", "gold": "#a9a06b", "goldLight": "#e6e2c3", "card": "#fdfff8", "line": "#d2e2c8", "muted": "#54684c", "shade": "rgba(30,60,28,.72)"}}, {"id": "housewarming-03", "name_my": "မိုးပြာအိမ်", "layout": "arch", "effect": "slide", "pattern": "waves", "radius": "26px", "vars": {"bg": "#edf4fa", "ink": "#1e3448", "accent": "#3d6a96", "gold": "#b08d3e", "goldLight": "#e8dcbb", "card": "#ffffff", "line": "#cfdfec", "muted": "#4d6882", "shade": "rgba(25,55,85,.72)"}}, {"id": "housewarming-04", "name_my": "ရွှေရောင်အိမ်", "layout": "glass", "effect": "shimmer", "pattern": "rings", "radius": "22px", "vars": {"bg": "#fbf3df", "ink": "#3d2f16", "accent": "#8a6d1b", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#fffdf6", "line": "#ead9ac", "muted": "#6b5d3f", "shade": "rgba(70,52,12,.72)"}}, {"id": "housewarming-05", "name_my": "ပန်းရောင်အိမ်", "layout": "hero", "effect": "petals", "pattern": "floral", "radius": "28px", "vars": {"bg": "#fdf0f2", "ink": "#4a2a34", "accent": "#a64d68", "gold": "#c9a227", "goldLight": "#f6e3c5", "card": "#ffffff", "line": "#f2d2da", "muted": "#8a626e", "shade": "rgba(95,40,55,.72)"}}, {"id": "housewarming-06", "name_my": "သစ်သားအိမ်", "layout": "frame", "effect": "fadeup", "pattern": "diagonal", "radius": "14px", "vars": {"bg": "#f6ecdd", "ink": "#3a2a18", "accent": "#7a5326", "gold": "#b07d2b", "goldLight": "#e8c98a", "card": "#fffaf2", "line": "#e6d2ae", "muted": "#7a6248", "shade": "rgba(70,48,20,.72)"}}, {"id": "housewarming-07", "name_my": "ခရင်မ်အိမ်", "layout": "minimal", "effect": "fadeup", "pattern": "none", "radius": "18px", "vars": {"bg": "#faf6ee", "ink": "#38302a", "accent": "#6b5a44", "gold": "#b8a184", "goldLight": "#efe3d0", "card": "#ffffff", "line": "#e7ddd0", "muted": "#6d6154", "shade": "rgba(65,55,45,.72)"}}, {"id": "housewarming-08", "name_my": "ညနေခင်းအိမ်", "layout": "split", "effect": "glow", "pattern": "stripes", "radius": "24px", "vars": {"bg": "#2b1c2e", "ink": "#f6ecf2", "accent": "#d99a5c", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#3a2740", "line": "#553a5c", "muted": "#cbb4c9", "shade": "rgba(30,15,35,.80)"}}, {"id": "housewarming-09", "name_my": "လာဗင်ဒါအိမ်", "layout": "arch", "effect": "sparkles", "pattern": "dots", "radius": "26px", "vars": {"bg": "#f4f0fb", "ink": "#382c4e", "accent": "#6d4c9f", "gold": "#a8894a", "goldLight": "#e8d5a8", "card": "#ffffff", "line": "#e0d4f2", "muted": "#6a5a80", "shade": "rgba(60,40,90,.72)"}}, {"id": "housewarming-10", "name_my": "မြစိမ်းအိမ်", "layout": "glass", "effect": "leaves", "pattern": "laurel", "radius": "22px", "vars": {"bg": "#e9f4ef", "ink": "#173a30", "accent": "#0f5c44", "gold": "#b08d3e", "goldLight": "#e8dcbb", "card": "#f8fdfa", "line": "#c8e2d6", "muted": "#48685c", "shade": "rgba(10,60,45,.72)"}}], "shop": [{"id": "shop-01", "name_my": "ရွှေဆိုင်သစ်", "layout": "hero", "effect": "sparkles", "pattern": "dots", "radius": "24px", "vars": {"bg": "#101d38", "ink": "#eef1f8", "accent": "#d9b95c", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#182a4d", "line": "#2c4470", "muted": "#a7b4cc", "shade": "rgba(5,12,28,.80)"}}, {"id": "shop-02", "name_my": "အနီရွှေဆိုင်", "layout": "frame", "effect": "glow", "pattern": "diagonal", "radius": "16px", "vars": {"bg": "#fdf0ec", "ink": "#471d16", "accent": "#b03424", "gold": "#c9973d", "goldLight": "#f2dcb4", "card": "#fffdf9", "line": "#f2cfc2", "muted": "#8a5a4c", "shade": "rgba(100,35,20,.72)"}}, {"id": "shop-03", "name_my": "စိမ်းပြာဆိုင်", "layout": "split", "effect": "gradient", "pattern": "waves", "radius": "22px", "vars": {"bg": "#e8f6f4", "ink": "#123a36", "accent": "#0b6b5e", "gold": "#b08d3e", "goldLight": "#e8dcbb", "card": "#f8fdfc", "line": "#c2e4dc", "muted": "#41665e", "shade": "rgba(8,70,62,.72)"}}, {"id": "shop-04", "name_my": "ခရမ်းရွှေဆိုင်", "layout": "glass", "effect": "sparkles", "pattern": "stars", "radius": "24px", "vars": {"bg": "#241238", "ink": "#f2eafc", "accent": "#c9a2e8", "gold": "#d4af37", "goldLight": "#f6e27a", "card": "#321a4d", "line": "#4c2a75", "muted": "#c4aee0", "shade": "rgba(25,8,45,.80)"}}, {"id": "shop-05", "name_my": "ပန်းရောင်ဆိုင်", "layout": "arch", "effect": "confetti", "pattern": "confetti", "radius": "28px", "vars": {"bg": "#ffeef4", "ink": "#4d1630", "accent": "#b03a68", "gold": "#d97b9f", "goldLight": "#ffd3e2", "card": "#fffafd", "line": "#f6c9da", "muted": "#84506a", "shade": "rgba(95,25,55,.72)"}}, {"id": "shop-06", "name_my": "လိမ္မော်ဆိုင်", "layout": "hero", "effect": "confetti", "pattern": "stripes", "radius": "20px", "vars": {"bg": "#fff2e2", "ink": "#4a2c10", "accent": "#c96a12", "gold": "#e0a83c", "goldLight": "#fbe0ae", "card": "#fffdf6", "line": "#f4d9b2", "muted": "#8a663c", "shade": "rgba(105,60,10,.72)"}}, {"id": "shop-07", "name_my": "အနက်ရွှေဆိုင်", "layout": "minimal", "effect": "shimmer", "pattern": "none", "radius": "12px", "vars": {"bg": "#141414", "ink": "#f5efe0", "accent": "#d9b95c", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#1f1f1f", "line": "#3a3527", "muted": "#c9c0a8", "shade": "rgba(0,0,0,.82)"}}, {"id": "shop-08", "name_my": "မိုးပြာဆိုင်", "layout": "split", "effect": "slide", "pattern": "grid", "radius": "20px", "vars": {"bg": "#eaf2fb", "ink": "#16304d", "accent": "#2563a8", "gold": "#b08d3e", "goldLight": "#e8dcbb", "card": "#ffffff", "line": "#c9dcef", "muted": "#4a6a8a", "shade": "rgba(18,50,90,.72)"}}, {"id": "shop-09", "name_my": "စိမ်းနုဆိုင်", "layout": "arch", "effect": "leaves", "pattern": "laurel", "radius": "26px", "vars": {"bg": "#eef7e8", "ink": "#23401c", "accent": "#4a7a2e", "gold": "#a9a06b", "goldLight": "#e6e2c3", "card": "#fcfff6", "line": "#d6e8c4", "muted": "#58704c", "shade": "rgba(40,80,30,.72)"}}, {"id": "shop-10", "name_my": "နီညိုဆိုင်", "layout": "glass", "effect": "glow", "pattern": "lace", "radius": "22px", "vars": {"bg": "#33101a", "ink": "#fbeef0", "accent": "#e08aa0", "gold": "#c9a227", "goldLight": "#f3d98b", "card": "#451826", "line": "#652a3c", "muted": "#e0b4c0", "shade": "rgba(40,8,18,.80)"}}]};
+const FIELDS = ['title','names','date','time','hours','venue','address','maps','phone','viber','messenger','note','parents1','parents2','livestream','hashtag','promo','story1date','story1','story2date','story2','story3date','story3','timeline','dresscode','dressnote'];
 const MONTHS_MY = ['ဇန်နဝါရီလ','ဖေဖော်ဝါရီလ','မတ်လ','ဧပြီလ','မေလ','ဇွန်လ','ဇူလိုင်လ','ဩဂုတ်လ','စက်တင်ဘာလ','အောက်တိုဘာလ','နိုဝင်ဘာလ','ဒီဇင်ဘာလ'];
 const DAYS_MY = ['တနင်္ဂနွေနေ့','တနင်္လာနေ့','အင်္ဂါနေ့','ဗုဒ္ဓဟူးနေ့','ကြာသပတေးနေ့','သောကြာနေ့','စနေနေ့'];
 const MY_DIGITS = '၀၁၂၃၄၅၆၇၈၉';
 
 let currentTemplate = 'wedding';
-let currentDesign = { wedding:'wedding-01', birthday:'birthday-01', party:'party-01', graduation:'graduation-01' };
+let currentDesign = { wedding:'wedding-01', birthday:'birthday-01', party:'party-01', graduation:'graduation-01', donation:'donation-01', housewarming:'housewarming-01', shop:'shop-01' };
 let uploadedPhoto = '';      /* data URL */
+let uploadedGallery = [];    /* gallery ပုံများ data URL (အများဆုံး ၆ ပုံ) */
 let lastDefaults = null;     /* မူရင်း နမူနာတန်ဖိုးများ (template ပြောင်းရင် စစ်ရန်) */
 
 function $(id){ return document.getElementById(id); }
@@ -247,6 +348,9 @@ function myNum(n){ return String(n).replace(/[0-9]/g, d => MY_DIGITS[+d]); }
 function readForm(){
   const d = { template: currentTemplate, design: currentDesign[currentTemplate] };
   FIELDS.forEach(f => { d[f] = $('f-' + f).value.trim(); });
+  d.wishes = $('f-wishes-on').checked;
+  d.hosturl = $('f-guest-url').value.trim();
+  d.gallery = uploadedGallery.slice(0, 6);
   return d;
 }
 function fillForm(values){
@@ -300,7 +404,16 @@ const MUSIC_TRACKS = {
     melody: [[69,0,.5],[72,.5,.5],[76,1,.5],[72,1.5,.5],[69,2,.5],[72,2.5,.5],[76,3,1],[77,4,.5],[76,4.5,.5],[72,5,.5],[69,5.5,.5],[65,6,1],[69,7,1],[72,8,.5],[76,8.5,.5],[79,9,1],[76,10,.5],[74,10.5,.5],[71,11,1],[74,12,.5],[71,12.5,.5],[67,13,.5],[71,13.5,.5],[74,14,1],[71,15,1],[69,16,.5],[72,16.5,.5],[76,17,.5],[72,17.5,.5],[69,18,.5],[72,18.5,.5],[76,19,1],[77,20,.5],[79,20.5,.5],[81,21,1],[79,22,.5],[76,22.5,.5],[72,23,1],[74,24,.5],[76,24.5,.5],[79,25,1],[84,26,1],[79,27,1],[76,28,1],[72,29,1],[69,30,2]] },
   graduation: { bpm: 96, beatsPerBar: 4, bars: 8, wave: 'triangle', bassWave: 'sine',
     chords: [[48,60,64,67],[41,53,57,60],[43,55,59,62],[48,60,64,67],[45,57,60,64],[41,53,57,60],[43,55,59,62],[48,60,64,67]],
-    melody: [[60,0,1],[64,1,1],[67,2,1],[72,3,1],[77,4,1.5],[76,5.5,.5],[72,6,1],[67,7,1],[71,8,1],[74,9,1],[79,10,1.5],[74,11.5,.5],[72,12,2],[67,14,1],[64,15,1],[69,16,1],[72,17,1],[76,18,1.5],[72,19.5,.5],[77,20,1],[76,21,1],[74,22,1],[71,23,1],[72,24,1],[76,25,1],[79,26,1],[84,27,1],[79,28,1.5],[76,29.5,.5],[72,30,2]] }
+    melody: [[60,0,1],[64,1,1],[67,2,1],[72,3,1],[77,4,1.5],[76,5.5,.5],[72,6,1],[67,7,1],[71,8,1],[74,9,1],[79,10,1.5],[74,11.5,.5],[72,12,2],[67,14,1],[64,15,1],[69,16,1],[72,17,1],[76,18,1.5],[72,19.5,.5],[77,20,1],[76,21,1],[74,22,1],[71,23,1],[72,24,1],[76,25,1],[79,26,1],[84,27,1],[79,28,1.5],[76,29.5,.5],[72,30,2]] },
+  donation: { bpm: 60, beatsPerBar: 4, bars: 8, wave: 'sine', bassWave: 'sine',
+    chords: [[48,60,64,67],[43,55,59,62],[45,57,60,64],[41,53,57,60],[48,60,64,67],[43,55,59,62],[41,53,57,60],[43,55,59,62]],
+    melody: [[72,0,2],[76,2,2],[79,4,2],[76,6,2],[74,8,2],[72,10,2],[69,12,2],[67,14,2],[72,16,2],[76,18,2],[77,20,2],[76,22,2],[74,24,2],[71,26,2],[72,28,4]] },
+  housewarming: { bpm: 84, beatsPerBar: 4, bars: 8, wave: 'triangle', bassWave: 'sine',
+    chords: [[48,60,64,67],[45,57,60,64],[41,53,57,60],[43,55,59,62],[48,60,64,67],[45,57,60,64],[41,53,57,60],[43,55,59,62]],
+    melody: [[72,0,1],[74,1,1],[76,2,1.5],[74,3.5,.5],[72,4,1],[69,5,1],[67,6,2],[72,8,1],[76,9,1],[77,10,1.5],[76,11.5,.5],[74,12,1],[71,13,1],[67,14,2],[72,16,1],[74,17,1],[76,18,1.5],[79,19.5,.5],[76,20,1],[74,21,1],[72,22,2],[74,24,1],[71,25,1],[72,26,2],[72,28,4]] },
+  shop: { bpm: 116, beatsPerBar: 4, bars: 8, wave: 'triangle', bassWave: 'triangle',
+    chords: [[48,60,64,67],[43,55,59,62],[45,57,60,64],[41,53,57,60],[48,60,64,67],[43,55,59,62],[45,57,60,64],[43,55,59,62]],
+    melody: [[72,0,.5],[76,.5,.5],[79,1,1],[76,2,.5],[79,2.5,.5],[84,3,1],[79,4,.5],[76,4.5,.5],[74,5,1],[71,6,1],[67,7,1],[72,8,.5],[76,8.5,.5],[79,9,1],[81,10,1],[79,11,1],[76,12,1],[74,13,1],[72,14,2],[76,16,.5],[79,16.5,.5],[84,17,1],[81,18,1],[79,19,1],[77,20,1],[76,21,1],[74,22,1],[71,23,1],[72,24,1],[76,25,1],[79,26,1],[84,27,1],[79,28,2],[72,30,2]] }
 };
 /* ဒီ function ကို export ဖိုင်ထဲလည်း ဒီအတိုင်း ထည့်သွင်းသည် (toString) */
 function createMusicPlayer(track, volume){
@@ -370,6 +483,1245 @@ function musicChoice(){
   };
 }
 
+
+/* ===== QR Code (offline — external API မသုံးပါ) =====
+   QRCode for JavaScript, Copyright (c) 2009 Kazuhiko Arase,
+   http://www.d-project.com/ — Licensed under the MIT license. */
+var QRMode = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+var QRErrorCorrectLevel = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+var QRMaskPattern = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = unescape(encodeURIComponent(data)); /* UTF-8 bytes */
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+
+//---------------------------------------------------------------------
+
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+
+function qrMake(text){
+  for(var type = 1; type <= 24; type++){
+    try {
+      var qr = new QRCode(type, QRErrorCorrectLevel.M);
+      qr.addData(text); qr.make();
+      return qr;
+    } catch(e) { /* ပိုကြီးတဲ့ type နဲ့ ထပ်စမ်းမည် */ }
+  }
+  return null;
+}
+function qrSvg(text){
+  var qr = qrMake(text);
+  if(!qr) return '';
+  var n = qr.getModuleCount(), d = '';
+  for(var r = 0; r < n; r++) for(var c = 0; c < n; c++)
+    if(qr.isDark(r, c)) d += 'M' + (c + 4) + ' ' + (r + 4) + 'h1v1h-1z';
+  return '<svg viewBox="0 0 ' + (n + 8) + ' ' + (n + 8) + '" width="220" height="220" role="img" aria-label="ဖိတ်စာ QR code" style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:0"><path d="' + d + '" fill="#111"/></svg>';
+}
+
 /* ===== ဖိတ်စာ HTML တည်ဆောက်ခြင်း (preview နှင့် download နှစ်ခုလုံး သုံးသည်) ===== */
 function buildInvitation(d, photoSrc, withCover, music){ /* withCover = download ဖိုင်အတွက်သာ၊ preview မှာ အဖုံး မပါပါ */
   const theme = THEMES[d.template] || THEMES.wedding;
@@ -394,6 +1746,206 @@ function buildInvitation(d, photoSrc, withCover, music){ /* withCover = download
   ].filter(Boolean).join('\n  ');
   const noteHtml = d.note ? '<section class="reveal"><p class="divider">✦ ✦ ✦</p><p>' + esc(d.note).replace(/\n/g,'<br>') + '</p></section>' : '';
 
+  /* ===== Premium မင်္ဂလာ Design (စာအိတ်ဖွင့် + ဇာတ်လမ်း + အချိန်ဇယား + Dress code) ===== */
+  const premium = !!design.premium;
+  const monoParts = String(names || '').split(/နှင့်|&|and/i).map(function(x){ return x.trim(); }).filter(Boolean);
+  const monogram = monoParts.length >= 2
+    ? (Array.from(monoParts[0])[0] || '') + ' ♥ ' + (Array.from(monoParts[1])[0] || '')
+    : (Array.from(names || title)[0] || '💌');
+  const storyItems = [
+    ['💫 တွေ့ဆုံခြင်း', d.story1date, d.story1],
+    ['💞 ချစ်သူဖြစ်ခြင်း', d.story2date, d.story2],
+    ['💍 စေ့စပ်ခြင်း', d.story3date, d.story3]
+  ].filter(function(x){ return x[2]; });
+  const storyHtml = (premium && storyItems.length)
+    ? '<section class="reveal">\n  <h2>💕 ကျွန်တော်တို့ ဇာတ်လမ်း</h2>\n  <div class="story">\n' +
+      storyItems.map(function(x){
+        return '    <div class="story-item"><p class="story-head">' + x[0] + '</p>' +
+          (x[1] ? '<p class="story-date">' + esc(x[1]) + '</p>' : '') +
+          '<p>' + esc(x[2]).replace(/\n/g,'<br>') + '</p></div>';
+      }).join('\n') + '\n  </div>\n</section>\n' : '';
+  const showTimeline = premium || d.template === 'donation' || d.template === 'housewarming' || d.template === 'shop';
+  const timelineHead = d.template === 'donation' ? '🙏 အလှူတော် အစီအစဉ်' : d.template === 'shop' ? '🕘 ဖွင့်ပွဲ အစီအစဉ်' : d.template === 'housewarming' ? '🕘 အစီအစဉ်' : '🕘 ပွဲအချိန်ဇယား';
+  const timelineItems = showTimeline ? String(d.timeline || '').split('\n').map(function(l){ return l.trim(); }).filter(Boolean) : [];
+  const timelineHtml = timelineItems.length
+    ? '<section class="reveal">\n  <h2>' + timelineHead + '</h2>\n  <div class="card timeline">\n' +
+      timelineItems.map(function(l){
+        const parts = l.split('|');
+        const when = (parts[0] || '').trim(), what = parts.slice(1).join('|').trim();
+        return what
+          ? '    <div class="tl-row"><span class="tl-when">' + esc(when) + '</span><span class="tl-what">' + esc(what) + '</span></div>'
+          : '    <div class="tl-row"><span class="tl-what">' + esc(when) + '</span></div>';
+      }).join('\n') + '\n  </div>\n</section>\n' : '';
+  const DRESS_HEX = {'အနက်':'#1a1a1a','နက်ပြာ':'#1b2f5e','အပြာ':'#3a6ea5','မိုးပြာ':'#a8c8e8','ပန်းရောင်':'#e8a0b4','ပန်းရောင်နု':'#f4cdd8','အနီ':'#b03030','နီညို':'#7a2e35','ရွှေရောင်':'#c9a227','ရွှေ':'#c9a227','ငွေရောင်':'#c0c4cc','အဖြူ':'#ffffff','အစိမ်း':'#4a7a52','စိမ်းဖျော့':'#b5c4a8','ခရမ်း':'#7a5a9e','လာဗင်ဒါ':'#c3b2db','အဝါ':'#e8c84a','လိမ္မော်':'#e08a3c','အညို':'#8a5a2b','အညိုဖျော့':'#c8a882','မီးခိုး':'#8a8f98','ဆင်စွယ်':'#f2ead8','ခရင်မ်':'#f5ecd7'};
+  const dressItems = premium ? String(d.dresscode || '').split(/[,၊]/).map(function(x){ return x.trim(); }).filter(Boolean) : [];
+  const dressHtml = dressItems.length
+    ? '<section class="reveal">\n  <h2>👗 Dress Code</h2>\n  <p class="muted">ဒီအရောင်လေးတွေ ဝတ်ဆင်လာရင် ပိုပြီး လှပပါလိမ့်မယ်</p>\n  <div class="dress">\n' +
+      dressItems.map(function(c){
+        const hex = /^#[0-9a-fA-F]{3,8}$/.test(c) ? c : (DRESS_HEX[c] || '#c9a227');
+        return '    <div class="dress-item"><span class="swatch" style="background:' + hex + '"></span><span>' + esc(c) + '</span></div>';
+      }).join('\n') + '\n  </div>\n' +
+      (d.dressnote ? '  <p class="muted">' + esc(d.dressnote) + '</p>\n' : '') + '</section>\n' : '';
+  const premiumCss = !premium ? '' :
+  '.story{max-width:480px;margin:1rem auto;text-align:left;position:relative;padding-left:1.6rem}\n' +
+  '.story::before{content:\'\';position:absolute;left:.45rem;top:.6rem;bottom:.6rem;width:2px;background:linear-gradient(var(--gold),var(--line))}\n' +
+  '.story-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;margin:1rem 0;box-shadow:0 8px 24px rgba(0,0,0,.06)}\n' +
+  '.story-item::before{content:\'♥\';position:absolute;left:-1.6rem;top:1.05rem;width:.95rem;height:.95rem;font-size:.8rem;color:var(--gold);text-align:center}\n' +
+  '.story-head{font-weight:700;color:var(--accent);font-size:1.08rem}.story-date{color:var(--gold);font-weight:700;font-size:.92rem}\n' +
+  '.timeline{text-align:left;max-width:480px;margin:1rem auto}\n' +
+  '.tl-row{display:flex;gap:1rem;padding:.55rem 0;border-bottom:1px dashed var(--line)}.tl-row:last-child{border-bottom:none}\n' +
+  '.tl-when{flex:0 0 7.5rem;font-weight:700;color:var(--accent)}.tl-what{flex:1}\n' +
+  '.dress{display:flex;flex-wrap:wrap;justify-content:center;gap:1.1rem;margin:1.2rem auto}\n' +
+  '.dress-item{display:flex;flex-direction:column;align-items:center;gap:.35rem;font-size:.9rem;color:var(--muted)}\n' +
+  '.swatch{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);box-shadow:0 4px 14px rgba(0,0,0,.15)}\n' +
+  '.envelope{position:relative;width:min(340px,86vw);margin:1.4rem auto;perspective:900px}\n' +
+  '.env-body{position:relative;background:linear-gradient(160deg,var(--card),var(--bg));border:2px solid var(--gold);border-radius:14px;padding:2.6rem 1.2rem 2rem;box-shadow:0 18px 44px rgba(0,0,0,.18);overflow:hidden}\n' +
+  '.env-flap{position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(180deg,var(--gold-light),var(--card));clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform .9s ease;z-index:2;border-bottom:1px solid var(--gold)}\n' +
+  '.env-seal{position:relative;z-index:3;width:74px;height:74px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--gold-light),var(--gold));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.05rem;box-shadow:0 8px 22px rgba(0,0,0,.25);transition:opacity .5s ease,transform .5s ease}\n' +
+  '.env-letter{position:relative;z-index:1;margin-top:1rem;opacity:.0;transform:translateY(14px);transition:opacity .8s ease .35s,transform .8s ease .35s}\n' +
+  '.envelope.open .env-flap{transform:rotateX(178deg)}\n' +
+  '.envelope.open .env-seal{opacity:0;transform:scale(.6)}\n' +
+  '.envelope.open .env-letter{opacity:1;transform:none}\n' +
+  '@media (prefers-reduced-motion:reduce){.env-flap,.env-seal,.env-letter{transition:none}}\n';
+
+
+  /* ===== အပို အချက်များ (gallery / မိဘ / live / hashtag / ဆုတောင်း / QR) ===== */
+  const HOST_LABELS = {
+    wedding: ['👨‍👩‍👧‍👦 မိဘများ', 'သတို့သားဘက် မိဘ', 'သတို့သမီးဘက် မိဘ'],
+    donation: ['🙏 ရှင်လောင်း / နားသ', 'ရှင်လောင်း အမည်', 'နားသမည့် သမီး အမည်'],
+    housewarming: ['🏠 အိမ်ရှင် မိသားစု', 'အိမ်ရှင် အမည်', 'အိမ်ရှင်မ အမည်'],
+    shop: ['🏪 ဆိုင်အချက်အလက်', 'ဆိုင်ရှင် အမည်', 'လုပ်ငန်း အမျိုးအစား']
+  };
+  const hostLabels = HOST_LABELS[d.template] || ['👨‍👩‍👧 မိဘ / အုပ်ထိန်းသူ', 'မိဘ / အုပ်ထိန်းသူ', 'မိဘ / အုပ်ထိန်းသူ'];
+  const parentsHtml = (d.parents1 || d.parents2)
+    ? '<section class="reveal">\n  <p class="divider">✦ ✦ ✦</p>\n  <h2>' + hostLabels[0] + '</h2>\n  <div class="parents">\n' +
+      (d.parents1 ? '    <div class="card parent-card"><p class="muted">' + hostLabels[1] + '</p><p class="big">' + esc(d.parents1) + '</p></div>\n' : '') +
+      (d.parents2 ? '    <div class="card parent-card"><p class="muted">' + hostLabels[2] + '</p><p class="big">' + esc(d.parents2) + '</p></div>\n' : '') +
+      '  </div>\n</section>\n' : '';
+  const galleryPics = Array.isArray(d.gallery) ? d.gallery.filter(Boolean).slice(0, 6) : [];
+  const galleryHtml = galleryPics.length
+    ? '<section class="reveal">\n  <h2>📸 ဓာတ်ပုံများ</h2>\n  <div class="gallery">\n' +
+      galleryPics.map(function(src, i){
+        return '    <button type="button" class="gal-item" data-gal="' + i + '"><img src="' + esc(src) + '" alt="ဓာတ်ပုံ ' + (i + 1) + '" loading="lazy"></button>';
+      }).join('\n') +
+      '\n  </div>\n  <p class="muted">ပုံကို နှိပ်ပြီး အကြီး ကြည့်နိုင်ပါတယ်</p>\n</section>\n' +
+      '<div id="lightbox" hidden><button type="button" id="lbClose" aria-label="ပိတ်ရန်">✕</button>' +
+      '<button type="button" id="lbPrev" aria-label="ရှေ့ပုံ">‹</button><img id="lbImg" alt="ဓာတ်ပုံ အကြီး">' +
+      '<button type="button" id="lbNext" aria-label="နောက်ပုံ">›</button><p id="lbCount"></p></div>\n' : '';
+  const promoHtml = d.promo
+    ? '<section class="reveal">\n  <h2>🎉 အထူး အစီအစဉ်</h2>\n  <div class="card"><p class="big">' + esc(d.promo).replace(/\n/g,'<br>') + '</p></div>\n</section>\n' : '';
+  const liveUrl = /^https?:\/\//i.test(d.livestream || '') ? d.livestream : '';
+  const liveHtml = liveUrl
+    ? '<section class="reveal">\n  <h2>📺 Live ကြည့်ရန်</h2>\n' +
+      '  <p class="muted">မလာနိုင်ရင် အွန်လိုင်းကနေ တိုက်ရိုက် ကြည့်နိုင်ပါတယ်။</p>\n' +
+      '  <a class="btn" href="' + esc(liveUrl) + '" target="_blank" rel="noopener">📺 Live ကြည့်ရန်</a>\n</section>\n' : '';
+  const hashtag = d.hashtag ? (d.hashtag.charAt(0) === '#' ? d.hashtag : '#' + d.hashtag.replace(/\s+/g, '')) : '';
+  const hashtagHtml = hashtag
+    ? '<section class="reveal">\n  <h2>📷 ဓာတ်ပုံ မျှဝေရန်</h2>\n' +
+      '  <p class="muted">ပွဲမှာ ရိုက်ထားတဲ့ ပုံတွေကို ဒီ hashtag နဲ့ တင်ပေးပါ။ နှိပ်လိုက်ရင် ကူးယူပေးပါမယ်။</p>\n' +
+      '  <button type="button" class="btn ghost" id="hashtagBtn">' + esc(hashtag) + '</button>\n' +
+      '  <p class="muted" id="hashtagStatus"></p>\n</section>\n' : '';
+  const wishesKey = 'tiplab-wishes-' + (title + '|' + names).split('').reduce(function(a, ch){ return ((a * 31) + ch.charCodeAt(0)) >>> 0; }, 7).toString(36);
+  const wishesHtml = d.wishes
+    ? '<section class="reveal">\n  <h2>💌 ဆုတောင်းစာ ရေးရန်</h2>\n' +
+      '  <div class="card wish-form">\n' +
+      '    <label for="wishName">အမည်</label>\n    <input type="text" id="wishName" placeholder="ကိုယ့်အမည် ရေးပါ">\n' +
+      '    <label for="wishText">ဆုတောင်းစာ</label>\n    <textarea id="wishText" rows="3" placeholder="ဆုတောင်းစကား ရေးပေးပါ…"></textarea>\n' +
+      '    <button type="button" class="btn" id="wishAdd">💌 ဆုတောင်းစာ ထည့်ရန်</button>\n' +
+      '    <p class="muted" id="wishStatus"></p>\n  </div>\n' +
+      '  <div id="wishList"></div>\n' +
+      '  <p class="muted" style="font-size:.88rem">ဆုတောင်းစာကို ဒီဖုန်း/ကွန်ပျူတာထဲမှာပဲ သိမ်းထားပါတယ် — ပွဲရှင်ဆီ အလိုအလျောက် မရောက်ပါ။ ပို့ချင်ရင် ဆုတောင်းစာအောက်က "ကူးယူရန်" ခလုတ်နှိပ်ပြီး Messenger/Viber ကနေ ပို့ပေးပါ။</p>\n</section>\n' : '';
+  const qrEmbedded = (d.hosturl && /^https?:\/\//i.test(d.hosturl)) ? qrSvg(d.hosturl) : '';
+  const qrHtml = qrEmbedded
+    ? '<section class="reveal">\n  <h2>🔳 QR Code</h2>\n  ' + qrEmbedded + '\n' +
+      '  <p class="muted">ဖုန်းနဲ့ scan ဖတ်ပြီး ဒီဖိတ်စာကို ဖွင့်နိုင်ပါတယ်</p>\n</section>\n' : '';
+  const extraCss =
+  '.timeline{text-align:left;max-width:480px;margin:1rem auto}\n' +
+  '.tl-row{display:flex;gap:1rem;padding:.55rem 0;border-bottom:1px dashed var(--line)}.tl-row:last-child{border-bottom:none}\n' +
+  '.tl-when{flex:0 0 7.5rem;font-weight:700;color:var(--accent)}.tl-what{flex:1}\n' +
+  '.parents{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;max-width:560px;margin:1rem auto}\n' +
+  '.parent-card{margin:0}.parent-card .big{font-size:1.12rem}\n' +
+  '.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem;max-width:560px;margin:1rem auto}\n' +
+  '.gal-item{border:none;padding:0;background:none;cursor:pointer;border-radius:var(--radius);overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.12)}\n' +
+  '.gal-item img{display:block;width:100%;height:180px;object-fit:cover}\n' +
+  '#lightbox{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center}\n' +
+  '#lightbox[hidden]{display:none}\n' +
+  '#lightbox img{max-width:92vw;max-height:84vh;border-radius:10px}\n' +
+  '#lightbox button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:none;border-radius:50%;width:48px;height:48px;font-size:1.5rem;cursor:pointer}\n' +
+  '#lbClose{top:16px;right:16px}#lbPrev{left:10px;top:50%}#lbNext{right:10px;top:50%}\n' +
+  '#lbCount{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff}\n' +
+  '.wish-form{text-align:left;max-width:480px;margin:1rem auto}\n' +
+  '.wish-form label{display:block;font-weight:700;color:var(--accent);margin:.7rem 0 .3rem}\n' +
+  '.wish-form input,.wish-form textarea{width:100%;padding:.75rem;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:1rem;background:var(--bg);color:var(--ink)}\n' +
+  '.wish-form .btn{display:block;margin:1rem auto 0}\n' +
+  '.wish-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;margin:.8rem auto;max-width:480px;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.06)}\n' +
+  '.wish-card .wish-name{font-weight:700;color:var(--accent)}\n' +
+  '.wish-card .btn{padding:.4rem 1.1rem;font-size:.9rem;margin:.5rem 0 0}\n';
+  let extraJs = '';
+  if(galleryPics.length || hashtag || d.wishes){
+    extraJs = '<script>\n(function(){\n';
+    if(galleryPics.length){
+      extraJs +=
+      "  var galImgs = Array.prototype.map.call(document.querySelectorAll('.gal-item img'), function(im){ return im.src; });\n" +
+      "  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCount = document.getElementById('lbCount'), cur = 0;\n" +
+      "  function showLb(i){ cur = (i + galImgs.length) % galImgs.length; lbImg.src = galImgs[cur]; lbCount.textContent = (cur + 1) + ' / ' + galImgs.length; lb.hidden = false; }\n" +
+      "  document.querySelectorAll('.gal-item').forEach(function(b){ b.addEventListener('click', function(){ showLb(Number(b.dataset.gal)); }); });\n" +
+      "  document.getElementById('lbClose').addEventListener('click', function(){ lb.hidden = true; });\n" +
+      "  document.getElementById('lbPrev').addEventListener('click', function(){ showLb(cur - 1); });\n" +
+      "  document.getElementById('lbNext').addEventListener('click', function(){ showLb(cur + 1); });\n" +
+      "  lb.addEventListener('click', function(e){ if(e.target === lb) lb.hidden = true; });\n" +
+      "  var touchX = null;\n" +
+      "  lb.addEventListener('touchstart', function(e){ touchX = e.changedTouches[0].clientX; }, {passive:true});\n" +
+      "  lb.addEventListener('touchend', function(e){ if(touchX === null) return; var dx = e.changedTouches[0].clientX - touchX; if(Math.abs(dx) > 40) showLb(cur + (dx < 0 ? 1 : -1)); touchX = null; }, {passive:true});\n" +
+      "  document.addEventListener('keydown', function(e){ if(lb.hidden) return; if(e.key === 'Escape') lb.hidden = true; if(e.key === 'ArrowLeft') showLb(cur - 1); if(e.key === 'ArrowRight') showLb(cur + 1); });\n";
+    }
+    if(hashtag){
+      extraJs +=
+      "  var hb = document.getElementById('hashtagBtn');\n" +
+      "  hb.addEventListener('click', function(){\n" +
+      "    var tag = hb.textContent.trim();\n" +
+      "    function done(){ document.getElementById('hashtagStatus').textContent = 'ကူးယူပြီးပါပြီ ✅ ' + tag; }\n" +
+      "    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(tag).then(done).catch(done); }\n" +
+      "    else { var ta = document.createElement('textarea'); ta.value = tag; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); }catch(e){} ta.remove(); done(); }\n" +
+      "  });\n";
+    }
+    if(d.wishes){
+      extraJs +=
+      "  var WKEY = " + jsonSafe(wishesKey) + ";\n" +
+      "  var wishList = document.getElementById('wishList');\n" +
+      "  function loadWishes(){ try { return JSON.parse(localStorage.getItem(WKEY) || '[]'); } catch(e){ return []; } }\n" +
+      "  function saveWishes(w){ try { localStorage.setItem(WKEY, JSON.stringify(w)); } catch(e){} }\n" +
+      "  function renderWishes(){\n" +
+      "    var wishes = loadWishes(); wishList.innerHTML = '';\n" +
+      "    wishes.forEach(function(w, i){\n" +
+      "      var card = document.createElement('div'); card.className = 'wish-card';\n" +
+      "      var nm = document.createElement('p'); nm.className = 'wish-name'; nm.textContent = '💌 ' + w.name;\n" +
+      "      var tx = document.createElement('p'); tx.textContent = w.text;\n" +
+      "      var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'btn ghost'; btn.textContent = '📋 ကူးယူပြီး ပို့ရန်';\n" +
+      "      btn.addEventListener('click', function(){\n" +
+      "        var msg = '💌 ဆုတောင်းစာ — ' + w.name + '\\n' + w.text;\n" +
+      "        function done(){ btn.textContent = 'ကူးယူပြီးပါပြီ ✅ Messenger/Viber မှာ paste လုပ်ပို့ပါ'; }\n" +
+      "        if(navigator.share){ navigator.share({text: msg}).catch(function(){}); }\n" +
+      "        else if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(msg).then(done).catch(done); }\n" +
+      "        else { var ta = document.createElement('textarea'); ta.value = msg; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); }catch(e){} ta.remove(); done(); }\n" +
+      "      });\n" +
+      "      card.appendChild(nm); card.appendChild(tx); card.appendChild(btn); wishList.appendChild(card);\n" +
+      "    });\n" +
+      "  }\n" +
+      "  document.getElementById('wishAdd').addEventListener('click', function(){\n" +
+      "    var name = document.getElementById('wishName').value.trim();\n" +
+      "    var text = document.getElementById('wishText').value.trim();\n" +
+      "    var st = document.getElementById('wishStatus');\n" +
+      "    if(!name || !text){ st.textContent = 'အမည်နဲ့ ဆုတောင်းစာ နှစ်ခုလုံး ရေးပေးပါ။'; return; }\n" +
+      "    var wishes = loadWishes(); wishes.unshift({name: name.slice(0, 60), text: text.slice(0, 500)});\n" +
+      "    saveWishes(wishes.slice(0, 50)); renderWishes();\n" +
+      "    document.getElementById('wishText').value = '';\n" +
+      "    st.textContent = 'ဆုတောင်းစာ ထည့်ပြီးပါပြီ ✅ ပွဲရှင်ဆီ ပို့ချင်ရင် အောက်က ကူးယူရန် ခလုတ် သုံးပါ။';\n" +
+      "  });\n" +
+      "  renderWishes();\n";
+    }
+    extraJs += '})();\n<\/script>\n';
+  }
+
   /* ===== အဖုံးမျက်နှာပြင် (download ဖိုင်အတွက်သာ) ===== */
   const coverCss = !withCover ? '' :
   'body.cover-locked{overflow:hidden}\n' +
@@ -416,6 +1968,7 @@ function buildInvitation(d, photoSrc, withCover, music){ /* withCover = download
   '    <p class="cover-title">' + esc(title) + '</p>\n' +
   (names ? '    <p class="cover-names">' + esc(names).replace(/\n/g,'<br>') + '</p>\n' : '') +
   (dt ? '    <p class="cover-date">' + esc(burmeseDate(dt)) + '<br>' + esc(burmeseTime(dt)) + '</p>\n' : '') +
+  (premium ? '    <div class="envelope" id="coverEnvelope"><div class="env-body"><div class="env-flap"></div><div class="env-seal">' + esc(monogram) + '</div><div class="env-letter"><p class="cover-names" style="font-size:1.5rem">' + esc(names || title) + '</p></div></div></div>\n' : '') +
   '    <p class="cover-guest" id="coverGuest">လေးစားအပ်ပါသော ဧည့်သည်တော်များ ထံသို့</p>\n' +
   '    <button class="btn cover-btn" id="coverOpen" type="button">💌 ဖိတ်စာ ဖွင့်ရန်</button>\n' +
   '  </div>\n</div>\n' +
@@ -430,9 +1983,11 @@ function buildInvitation(d, photoSrc, withCover, music){ /* withCover = download
   "    if(window.__startMusic) window.__startMusic();\n" +
   "    document.body.classList.remove('cover-locked');\n" +
   "    window.scrollTo(0, 0);\n" +
+  "    var env = document.getElementById('coverEnvelope');\n" +
+  "    if(env) env.classList.add('open');\n" +
   "    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ cover.remove(); return; }\n" +
-  "    cover.classList.add('cover-hide');\n" +
-  "    setTimeout(function(){ cover.remove(); }, 750);\n" +
+  "    setTimeout(function(){ cover.classList.add('cover-hide'); }, env ? 1150 : 0);\n" +
+  "    setTimeout(function(){ cover.remove(); }, env ? 1900 : 750);\n" +
   "  });\n" +
   '})();\n' +
   '<\/script>\n';
@@ -566,10 +2121,11 @@ function buildInvitation(d, photoSrc, withCover, music){ /* withCover = download
   '.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}\n' +
   '.reveal.show{opacity:1;transform:none}\n' +
   '@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.scroll-hint{animation:none}html{scroll-behavior:auto}}\n' +
-  designCss + coverCss + musicCss +
+  designCss + premiumCss + coverCss + musicCss + extraCss +
   '</style>\n</head>\n<body class="layout-' + design.layout + ' effect-' + design.effect + ' pattern-' + design.pattern + (withCover ? ' cover-locked' : '') + '">\n' + coverHtml + musicHtml + particlesHtml +
   headerHtml +
-  noteHtml + '\n' +
+  parentsHtml + noteHtml + '\n' + storyHtml + galleryHtml +
+
   '<section class="reveal">\n  <h2>📅 ပွဲနေ့ရက်နှင့် အချိန်</h2>\n  <div class="card">\n' +
   '    <p class="big">' + esc(burmeseDate(dt)) + '</p>\n' +
   '    <p>' + esc(burmeseTime(dt)) + ' တွင် စတင်ပါမည်</p>\n  </div>\n' +
@@ -580,14 +2136,17 @@ function buildInvitation(d, photoSrc, withCover, music){ /* withCover = download
   '    <div><b id="cd-m">–</b><span>မိနစ်</span></div>\n' +
   '    <div><b id="cd-s">–</b><span>စက္ကန့်</span></div>\n  </div>\n' +
   '  <button class="btn ghost" id="icsBtn" type="button">📆 Calendar ထဲ ထည့်ရန်</button>\n</section>\n' +
+  timelineHtml +
   '<section class="reveal">\n  <h2>📍 ပွဲနေရာ</h2>\n  <div class="card">\n' +
   '    <p class="big">' + esc(d.venue) + '</p>\n' +
   (d.address ? '    <p>' + esc(d.address) + '</p>\n' : '') +
   '  </div>\n' +
   '  <a class="btn" href="' + esc(maps) + '" target="_blank" rel="noopener">🗺️ Google Maps မှာ ကြည့်ရန်</a>\n</section>\n' +
+  promoHtml + liveHtml + dressHtml +
   (rsvpBtns ? '<section class="reveal">\n  <h2>💌 လာရောက်မည် / မလာနိုင်ပါ</h2>\n' +
     '  <p class="muted">အဆင်ပြေမပြေ ကြိုတင် အကြောင်းကြားပေးရင် ကျေးဇူးတင်ပါတယ်။</p>\n  ' +
     rsvpBtns + '\n</section>\n' : '') +
+  hashtagHtml + wishesHtml + qrHtml +
   '<footer>\n  <p class="divider">✦ ✦ ✦</p>\n  <p>ကြွရောက်ပေးမှုအတွက် ကျေးဇူးအထူးတင်ရှိပါသည် 🙏</p>\n  <p style="margin-top:.6rem;font-size:.85rem;letter-spacing:.04em"><a href="https://tiplabmm.github.io" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;font-weight:700">TIP LAB mm</a> · <a href="https://tiplabmm.github.io" target="_blank" rel="noopener" style="color:inherit">tiplabmm.github.io</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-NC-SA 4.0</a></p>\n</footer>\n' +
   '<script>\n' +
   'const EVENT_DATE = ' + jsonSafe(iso) + ';\n' +
@@ -622,7 +2181,7 @@ function buildInvitation(d, photoSrc, withCover, music){ /* withCover = download
   "  if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); }\n" +
   '}), {threshold:.15});\n' +
   "document.querySelectorAll('.reveal').forEach(el => io.observe(el));\n" +
-  '<\/script>\n</body>\n</html>\n';
+  '<\/script>\n' + extraJs + '</body>\n</html>\n';
 }
 
 /* ===== Preview ===== */
@@ -637,6 +2196,22 @@ function updatePreview(){
 }
 function setStatus(msg){ $('status').textContent = msg || ''; }
 
+
+/* ===== အမျိုးအစားအလိုက် field အမည်များ ===== */
+const FIELD_LABELS = {
+  wedding: { title:'ပွဲခေါင်းစဉ်', names:'အမည် / ဖိတ်ကြားသူ (ဥပမာ — မောင်အောင်အောင် နှင့် မလှလှ)', date:'ပွဲနေ့ရက်', time:'စတင်ချိန်', venue:'ပွဲနေရာ အမည်', address:'လိပ်စာ', note:'ထပ်ဆောင်း မှတ်ချက် / ဖိတ်ကြားစာ', parents1:'မိဘအမည် — သတို့သားဘက်', parents2:'မိဘအမည် — သတို့သမီးဘက်', timeline:'ပွဲအချိန်ဇယား (တစ်ကြောင်းကို တစ်ခုစီ — အချိန် | အစီအစဉ်)' },
+  birthday: { title:'ပွဲခေါင်းစဉ်', names:'အမည် / ဖိတ်ကြားသူ', date:'ပွဲနေ့ရက်', time:'စတင်ချိန်', venue:'ပွဲနေရာ အမည်', address:'လိပ်စာ', note:'ထပ်ဆောင်း မှတ်ချက် / ဖိတ်ကြားစာ', parents1:'မိဘ / အုပ်ထိန်းသူ အမည်', parents2:'မိဘ / အုပ်ထိန်းသူ အမည် (ဒုတိယ)', timeline:'ပွဲအချိန်ဇယား (Premium မင်္ဂလာ Design မှာသာ ပေါ်ပါမည်)' },
+  party: { title:'ပွဲခေါင်းစဉ်', names:'အမည် / ဖိတ်ကြားသူ', date:'ပွဲနေ့ရက်', time:'စတင်ချိန်', venue:'ပွဲနေရာ အမည်', address:'လိပ်စာ', note:'ထပ်ဆောင်း မှတ်ချက် / ဖိတ်ကြားစာ', parents1:'မိဘ / အုပ်ထိန်းသူ အမည်', parents2:'မိဘ / အုပ်ထိန်းသူ အမည် (ဒုတိယ)', timeline:'ပွဲအချိန်ဇယား (Premium မင်္ဂလာ Design မှာသာ ပေါ်ပါမည်)' },
+  graduation: { title:'ပွဲခေါင်းစဉ်', names:'အမည် / ဖိတ်ကြားသူ', date:'ပွဲနေ့ရက်', time:'စတင်ချိန်', venue:'ပွဲနေရာ အမည်', address:'လိပ်စာ', note:'ထပ်ဆောင်း မှတ်ချက် / ဖိတ်ကြားစာ', parents1:'မိဘ / အုပ်ထိန်းသူ အမည်', parents2:'မိဘ / အုပ်ထိန်းသူ အမည် (ဒုတိယ)', timeline:'ပွဲအချိန်ဇယား (Premium မင်္ဂလာ Design မှာသာ ပေါ်ပါမည်)' },
+  donation: { title:'အလှူခေါင်းစဉ်', names:'အလှူရှင် မိသားစု (ဥပမာ — ဦးဘမောင် နှင့် ဒေါ်ခင်စိန် မိသားစု)', date:'အလှူနေ့ရက်', time:'အလှူ စတင်ချိန်', venue:'ဘုန်းတော်ကြီးကျောင်း / ပွဲနေရာ', address:'လိပ်စာ', note:'ဖိတ်ကြားစာ', parents1:'ရှင်လောင်း အမည် (မရှိရင် အလွတ်ထားပါ)', parents2:'နားသမည့် သမီး အမည် (မရှိရင် အလွတ်ထားပါ)', timeline:'အလှူတော် အစီအစဉ် (တစ်ကြောင်းကို တစ်ခုစီ — အချိန် | အစီအစဉ်၊ ဥပမာ တရားနာ၊ ဆွမ်းကပ်၊ ဧည့်ခံ)' },
+  housewarming: { title:'ပွဲခေါင်းစဉ်', names:'အိမ်ရှင် မိသားစု (ဥပမာ — ဦးထွန်းရွှေ နှင့် ဒေါ်မယ်တင် မိသားစု)', date:'အိမ်သစ်တက်နေ့ရက်', time:'တရားနာ / စတင်ချိန်', venue:'အိမ်အမည် / နေရာ', address:'အိမ်လိပ်စာ', note:'ဖိတ်ကြားစာ', parents1:'အိမ်ရှင် အမည်', parents2:'အိမ်ရှင်မ အမည်', timeline:'အစီအစဉ် (တစ်ကြောင်းကို တစ်ခုစီ — အချိန် | အစီအစဉ်၊ ဥပမာ တရားနာ၊ ဧည့်ခံ)' },
+  shop: { title:'ပွဲခေါင်းစဉ်', names:'ဆိုင်အမည် (ဥပမာ — ရွှေမြန်မာ စတိုး)', date:'ဖွင့်ပွဲနေ့ရက်', time:'ဖွင့်ပွဲ စတင်ချိန်', venue:'ဆိုင်နေရာ အမည်', address:'ဆိုင်လိပ်စာ', note:'ဖိတ်ကြားစာ', parents1:'ဆိုင်ရှင် အမည်', parents2:'လုပ်ငန်း အမျိုးအစား (ဥပမာ — ကုန်စုံဆိုင်)', timeline:'ဖွင့်ပွဲ အစီအစဉ် (တစ်ကြောင်းကို တစ်ခုစီ — အချိန် | အစီအစဉ်)' }
+};
+function applyLabels(name){
+  const L = FIELD_LABELS[name] || FIELD_LABELS.wedding;
+  Object.keys(L).forEach(function(k){ const el = $('l-' + k); if(el) el.textContent = L[k]; });
+}
+
 /* ===== Template ရွေးချယ်ခြင်း ===== */
 function selectTemplate(name){
   const previous = readForm();
@@ -649,6 +2224,7 @@ function selectTemplate(name){
     fillForm(THEMES[name].defaults);
     lastDefaults = Object.assign({}, THEMES[name].defaults);
   }
+  applyLabels(name);
   if(!uploadedPhoto) $('photoPreview').src = THEMES[name].photo;
   renderDesignPicker();
   updatePreview();
@@ -658,7 +2234,7 @@ document.querySelectorAll('#templatePicker button').forEach(function(b){
 });
 
 
-/* ===== Design ရွေးချယ်ခြင်း (တစ်မျိုးကို ၂၅ မျိုး) ===== */
+/* ===== Design ရွေးချယ်ခြင်း ===== */
 function renderDesignPicker(){
   const box = $('designPicker');
   box.innerHTML = '';
@@ -856,6 +2432,91 @@ FIELDS.forEach(function(f){
   $('f-' + f).addEventListener('change', updatePreview);
 });
 renderDesignPicker();
+
+/* ===== Gallery ပုံများ (အများဆုံး ၆ ပုံ၊ ချုံ့ပြီး ထည့်သွင်းမည်) ===== */
+function compressImage(file){
+  return new Promise(function(resolve){
+    const reader = new FileReader();
+    reader.onload = function(){
+      const img = new Image();
+      img.onload = function(){
+        try {
+          const max = 1000, scale = Math.min(1, max / Math.max(img.width, img.height));
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.max(1, Math.round(img.width * scale));
+          canvas.height = Math.max(1, Math.round(img.height * scale));
+          canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+          resolve(canvas.toDataURL('image/jpeg', 0.82));
+        } catch(e) { resolve(String(reader.result || '')); }
+      };
+      img.onerror = function(){ resolve(String(reader.result || '')); };
+      img.src = String(reader.result || '');
+    };
+    reader.onerror = function(){ resolve(''); };
+    reader.readAsDataURL(file);
+  });
+}
+function renderGalleryThumbs(){
+  const box = $('galleryThumbs'); box.innerHTML = '';
+  uploadedGallery.forEach(function(src, i){
+    const wrap = document.createElement('span');
+    wrap.style.cssText = 'position:relative;display:inline-block';
+    const im = document.createElement('img');
+    im.src = src; im.alt = 'Gallery ပုံ ' + (i + 1);
+    im.style.cssText = 'width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid #d8dee9';
+    const del = document.createElement('button');
+    del.type = 'button'; del.textContent = '✕'; del.title = 'ဒီပုံ ဖယ်ရန်';
+    del.style.cssText = 'position:absolute;top:-6px;right:-6px;width:24px;height:24px;border-radius:50%;border:none;background:#c0392b;color:#fff;cursor:pointer;font-size:.8rem';
+    del.addEventListener('click', function(){
+      uploadedGallery.splice(i, 1); renderGalleryThumbs(); updatePreview();
+      setStatus('Gallery ပုံ ဖယ်ပြီးပါပြီ။ ကျန် ' + uploadedGallery.length + ' ပုံ။');
+    });
+    wrap.appendChild(im); wrap.appendChild(del); box.appendChild(wrap);
+  });
+}
+$('f-gallery').addEventListener('change', async function(ev){
+  const files = Array.from(ev.target.files || []).slice(0, 6 - uploadedGallery.length);
+  if(!files.length){ setStatus('Gallery ပုံ အများဆုံး ၆ ပုံပဲ ထည့်နိုင်ပါတယ်။'); return; }
+  setStatus('Gallery ပုံတွေ ပြင်ဆင်နေပါတယ်…');
+  for(const f of files){
+    const data = await compressImage(f);
+    if(data) uploadedGallery.push(data);
+  }
+  ev.target.value = '';
+  renderGalleryThumbs(); updatePreview();
+  setStatus('Gallery ပုံ ' + uploadedGallery.length + ' ပုံ ထည့်ပြီးပါပြီ ✅');
+});
+
+/* ===== QR Code (editor ထဲမှာ offline ထုတ်မည်) ===== */
+function drawQr(){
+  const url = $('f-guest-url').value.trim();
+  const canvas = $('qrCanvas'), hint = $('qrHint');
+  if(!url || !/^https?:\/\//i.test(url)){ canvas.style.display = 'none'; hint.style.display = ''; return null; }
+  const qr = qrMake(url);
+  if(!qr){ canvas.style.display = 'none'; hint.style.display = ''; $('qrStatus').textContent = 'Link ရှည်လွန်းလို့ QR ထုတ်မရပါ။'; return null; }
+  const n = qr.getModuleCount(), quiet = 4, size = 640, cell = size / (n + quiet * 2);
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = '#111111';
+  for(let r = 0; r < n; r++) for(let c = 0; c < n; c++)
+    if(qr.isDark(r, c)) ctx.fillRect((c + quiet) * cell, (r + quiet) * cell, Math.ceil(cell), Math.ceil(cell));
+  canvas.style.display = ''; hint.style.display = 'none';
+  $('qrStatus').textContent = '';
+  return canvas;
+}
+$('f-guest-url').addEventListener('input', function(){ drawQr(); updatePreview(); });
+$('qrDownloadBtn').addEventListener('click', function(){
+  const canvas = drawQr();
+  if(!canvas){ $('qrStatus').textContent = 'အရင်ဆုံး "တင်ပြီးသား ဖိတ်စာ link" ကို ဖြည့်ပေးပါ။'; $('f-guest-url').focus(); return; }
+  const a = document.createElement('a');
+  a.href = canvas.toDataURL('image/png');
+  a.download = 'invitation-qr.png';
+  document.body.appendChild(a); a.click(); a.remove();
+  $('qrStatus').textContent = 'QR ပုံ download ပြီးပါပြီ ✅ print ထုတ်ပြီး သုံးနိုင်ပါတယ်။';
+});
+$('f-wishes-on').addEventListener('change', updatePreview);
+
+applyLabels('wedding');
 fillForm(THEMES.wedding.defaults);
 lastDefaults = Object.assign({}, THEMES.wedding.defaults);
 updatePreview();
