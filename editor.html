@@ -145,10 +145,47 @@ footer a{color:#f3d98b}
 .reset-confirm.show{display:flex}
 .reset-confirm p{font-size:.9rem;color:#fecaca;margin:0;flex:1 1 180px}
 .reset-confirm .btn{padding:.5rem 1rem;font-size:.9rem;min-height:42px}
+
+/* ===== Modern Luxury UI polish (from studio-preview sample, adapted to TIP Lab navy/gold) ===== */
+body{font-family:'Pyidaungsu','Myanmar Text','Noto Sans Myanmar',system-ui,sans-serif;background:radial-gradient(1200px 600px at 50% -10%,#1d3153 0%,#0d1b33 55%)}
+::selection{background:#c9a227;color:#1a1405}
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:.55rem clamp(14px,4vw,40px);background:rgba(13,27,51,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,162,39,.35)}
+.topbar .brand{display:flex;align-items:center;gap:10px;min-width:0}
+.topbar .brandmark{width:38px;height:38px;flex:none;border:1px solid #d8bd8d;border-radius:50%;display:grid;place-items:center;color:#f3d98b;font-family:'Playfair Display',Georgia,serif;font-size:19px}
+.topbar .brand strong{display:block;font-size:13px;letter-spacing:.17em;color:#f3d98b;line-height:1.3}
+.topbar .brand small{display:block;font-size:8.5px;letter-spacing:.24em;color:#8fa1bf;line-height:1.3}
+.topbar a.guide-link{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:.45rem 1rem;border:1.5px solid #c9a227;border-radius:999px;color:#f3d98b;text-decoration:none;font-weight:700;font-size:.92rem;transition:background .2s,transform .15s}
+.topbar a.guide-link:hover{background:rgba(201,162,39,.15);transform:translateY(-1px)}
+header{padding-top:1.6rem}
+.eyebrow{font-size:10.5px;letter-spacing:.3em;color:#d8bd8d;font-weight:700;text-transform:uppercase}
+header h1{margin-top:.35rem}
+.panel{box-shadow:0 18px 50px rgba(0,0,0,.35);border-color:rgba(216,189,141,.22)}
+.panel h2,.preview-wrap h2{position:relative;padding-bottom:.45rem}
+.panel h2::after,.preview-wrap h2::after{content:'';position:absolute;left:0;bottom:0;width:52px;height:2px;background:linear-gradient(90deg,#c9a227,transparent)}
+.preview-wrap h2::after{left:50%;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#c9a227,transparent)}
+.templates button,.designs button,.wz-tile,.wz-chips button,.style-btn,.filter-btn{transition:transform .15s,border-color .2s,background .2s,box-shadow .2s}
+.templates button:hover,.designs button:hover,.wz-tile:hover,.wz-chips button:hover{transform:translateY(-2px);border-color:rgba(216,189,141,.65);box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.filter-btn{min-height:44px}
+input[type=text],input[type=date],input[type=time],input[type=tel],input[type=url],textarea,select{transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus,select:focus{outline:none;box-shadow:0 0 0 3px rgba(201,162,39,.35)}
+button:focus-visible,a:focus-visible{outline:3px solid rgba(243,217,139,.8);outline-offset:2px}
+.btn{background:linear-gradient(135deg,#e3c565,#c9a227);box-shadow:0 8px 24px rgba(201,162,39,.25)}
+.btn.ghost{background:transparent;box-shadow:none}
+.btn.ghost:hover{background:rgba(201,162,39,.12)}
+.wz-fill{background:linear-gradient(90deg,#a8841c,#e3c565)}
+.phone{border-color:#1a1405;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(216,189,141,.45)}
+.designs::-webkit-scrollbar,.wz-designs::-webkit-scrollbar{width:8px}
+.designs::-webkit-scrollbar-thumb,.wz-designs::-webkit-scrollbar-thumb{background:#2a3d5c;border-radius:99px}
+@media(max-width:860px){
+  .wz-nav{position:sticky;bottom:0;z-index:40;margin:1.4rem -1.3rem -1.4rem;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));background:rgba(13,27,51,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(201,162,39,.35);border-radius:0 0 20px 20px}
+}
+@media (prefers-reduced-motion:reduce){.templates button,.designs button,.wz-tile,.btn,.topbar a.guide-link{transition:none}.templates button:hover,.designs button:hover,.wz-tile:hover,.btn:hover{transform:none}}
 </style>
 </head>
 <body>
+<div class="topbar"><div class="brand"><div class="brandmark">T</div><div><strong>TIP LAB</strong><small>INVITATION STUDIO</small></div></div><a class="guide-link" href="guide.html">📖 လမ်းညွှန်</a></div>
 <header>
+  <div class="eyebrow">A Beautiful Way To Invite</div>
   <h1>💌 ဖိတ်စာ ပြင်ဆင်ရန် Editor</h1>
   <p>Template နှင့် Design (စုစုပေါင်း ၁၃၃ မျိုး — မင်္ဂလာ ၂၈ မျိုး၊ မွေးနေ့/ပါတီ/ဘွဲ့ရပွဲ ၂၅ မျိုးစီ၊ အလှူ/အိမ်သစ်/ဆိုင်သစ် ၁၀ မျိုးစီ) ရွေးပါ၊ စာသားဖြည့်ပါ၊ ကိုယ့်ဓာတ်ပုံ ထည့်ပါ — ပြီးရင် အဆင်သင့် ဖိတ်စာ HTML ဖိုင်ကို ဒေါင်းလုဒ် ဆွဲယူပါ။ Code ပြင်ရန် မလိုပါ။</p>
 </header>
